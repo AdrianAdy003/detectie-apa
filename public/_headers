@@ -1,0 +1,19 @@
+# Cache pentru fișiere statice (Cloudflare Workers static assets).
+# HTML-ul rămâne la setarea implicită (revalidare la fiecare vizită), ca modificările să apară imediat.
+
+# CSS/JS generate de Astro au hash în nume: se pot păstra un an.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Imagini și documente: numele nu au hash, deci cache de 7 zile + revalidare în fundal încă 30.
+# Dacă înlocuiești o imagine păstrând numele, unii vizitatori o pot vedea pe cea veche până la 7 zile.
+/*.webp
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/*.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/*.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/*.svg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+/*.pdf
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000

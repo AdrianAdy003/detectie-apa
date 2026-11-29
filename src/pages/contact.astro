@@ -72,22 +72,38 @@ const jsonLd = [
 
       <div class="form-field">
         <label for="name">Nume și prenume</label>
-        <input type="text" id="name" name="name" required />
+        <input type="text" id="name" name="name" autocomplete="name" required />
       </div>
 
       <div class="form-field">
         <label for="phone">Telefon</label>
-        <input type="tel" id="phone" name="phone" required />
+        <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required />
       </div>
 
       <div class="form-field">
         <label for="county">Județ</label>
-        <input type="text" id="county" name="county" required />
+        <select id="county" name="county" required>
+          <option value="">Alege județul</option>
+          {SERVICE_AREAS.map((area) => <option value={area}>{area}</option>)}
+          <option value="Alt județ">Alt județ</option>
+        </select>
       </div>
 
       <div class="form-field">
         <label for="locality">Localitate</label>
-        <input type="text" id="locality" name="locality" required />
+        <input type="text" id="locality" name="locality" autocomplete="address-level2" required />
+      </div>
+
+      <div class="form-field">
+        <label for="purpose">Pentru ce ai nevoie de apă? (opțional)</label>
+        <select id="purpose" name="purpose">
+          <option value="">Alege o variantă</option>
+          <option value="Casă / gospodărie">Casă / gospodărie</option>
+          <option value="Construcție nouă">Construcție nouă</option>
+          <option value="Irigații / agricol">Irigații / agricol</option>
+          <option value="Foraj anterior fără apă (a doua opinie)">Foraj anterior fără apă (a doua opinie)</option>
+          <option value="Altul">Altul</option>
+        </select>
       </div>
 
       <div class="form-field">

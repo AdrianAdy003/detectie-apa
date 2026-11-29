@@ -22,12 +22,17 @@ const currentPath = Astro.url.pathname;
       {SITE_NAME}
     </a>
 
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" />
-    <label for="nav-toggle" class="nav-toggle-label" aria-label="Deschide meniul">
+    <button
+      type="button"
+      class="nav-toggle-label"
+      aria-label="Meniu"
+      aria-expanded="false"
+      aria-controls="site-nav"
+    >
       <span></span>
-    </label>
+    </button>
 
-    <nav class="site-nav" aria-label="Navigare principală">
+    <nav class="site-nav" id="site-nav" aria-label="Navigare principală">
       <ul>
         {
           nav.map((item) => (
@@ -57,6 +62,20 @@ const currentPath = Astro.url.pathname;
     </div>
   </div>
 </header>
+
+<script>
+  // Meniul mobil: butonul anunță starea (aria-expanded); Escape închide meniul și
+  // readuce focusul pe buton; legăturile din meniul închis nu primesc focus (visibility: hidden).
+  const toggle = document.querySelector<HTMLButtonElement>('.nav-toggle-label');
+  const setOpen = (open: boolean) => toggle?.setAttribute('aria-expanded', String(open));
+  toggle?.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+</script>
 
 <style>
   .site-header {
@@ -90,20 +109,23 @@ const currentPath = Astro.url.pathname;
     display: none;
   }
 
-  .nav-toggle {
-    position: absolute;
-    opacity: 0;
-    pointer-events: none;
-  }
-
   .nav-toggle-label {
+    padding: 0.25rem;
+    border: none;
+    background: none;
     display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 5px;
-    width: 2rem;
-    height: 2rem;
+    width: 2.25rem;
+    height: 2.25rem;
     cursor: pointer;
+    border-radius: 0.3rem;
+  }
+
+  .nav-toggle-label:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
   }
 
   .nav-toggle-label span,
@@ -125,11 +147,14 @@ const currentPath = Astro.url.pathname;
     border-bottom: 1px solid var(--color-border);
     max-height: 0;
     overflow: hidden;
-    transition: max-height 0.2s ease;
+    visibility: hidden;
+    transition: max-height 0.2s ease, visibility 0s linear 0.2s;
   }
 
-  .nav-toggle:checked ~ .site-nav {
-    max-height: 24rem;
+  .nav-toggle-label[aria-expanded='true'] ~ .site-nav {
+    max-height: 28rem;
+    visibility: visible;
+    transition: max-height 0.2s ease;
   }
 
   .site-nav ul {
@@ -162,6 +187,7 @@ const currentPath = Astro.url.pathname;
       position: static;
       max-height: none;
       overflow: visible;
+      visibility: visible;
       border-bottom: none;
       background: transparent;
     }
