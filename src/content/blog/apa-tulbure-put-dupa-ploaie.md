@@ -31,9 +31,3 @@ Dacă apa se limpezește de la sine în câteva ore sau o zi, fără intervenți
 - **Nu bea apa tulbure fără analiză**, chiar dacă pare un fenomen "normal" — turbiditatea poate masca și o contaminare bacteriologică, mai ales după ploi abundente. Vezi [ghidul despre analizele de calitate a apei](/blog/analize-calitate-apa-dupa-foraj/).
 
 Dacă problema e frecventă și legată de fier sau mangan vizibil în apă, nu doar de particule de sol, recomandăm și [articolul dedicat acestui subiect](/blog/apa-cu-fier-mangan-put-filtrare/).
-
-## Programează o detecție
-
-[Solicită o ofertă](/contact/) sau scrie-ne direct pe
-[WhatsApp](https://wa.me/40774347851?text=Bun%C4%83%2C%20vreau%20o%20detec%C8%9Bie.%20Localitate%3A%20___%2C%20suprafa%C8%9B%C4%83%20teren%20aprox.%3A%20___%20mp) pentru o
-programare. Vezi și detalii complete despre [serviciul nostru de detecție a apei subterane](/servicii/).

@@ -37,8 +37,3 @@ Alegerea corectă a echipamentului depinde de duritatea reală măsurată și de
 ## E periculoasă apa dură pentru sănătate?
 
 Nu — duritatea nu e considerată un risc pentru sănătate, e mai degrabă o problemă de confort și de uzură a instalațiilor și electrocasnicelor. Asta nu înseamnă că poate fi ignorată la nesfârșit: pe termen lung, depunerile de calcar pot reduce semnificativ durata de viață a boilerului, mașinii de spălat sau instalației de apă caldă.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

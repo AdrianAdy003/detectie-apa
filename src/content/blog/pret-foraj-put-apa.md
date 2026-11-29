@@ -79,9 +79,3 @@ terenul tău, înainte ca aceste costuri de foraj să fie angajate. Câteva avan
 - **Cost fix, indiferent de rezultat** — 500 lei acoperă deplasarea, măsurătoarea și raportul.
 - **Acoperire până la 300 m adâncime**, cu echipament dedicat pentru evaluări de rezistivitate.
 - **Raport clar**, cu punctul recomandat, adâncimea estimată și observațiile din teren.
-
-## Programează o detecție
-
-[Solicită o ofertă](/contact/) sau scrie-ne direct pe
-[WhatsApp](https://wa.me/40774347851?text=Bun%C4%83%2C%20vreau%20o%20detec%C8%9Bie.%20Localitate%3A%20___%2C%20suprafa%C8%9B%C4%83%20teren%20aprox.%3A%20___%20mp) pentru o
-programare. Vezi și detalii complete despre [serviciul nostru de detecție a apei subterane](/servicii/).

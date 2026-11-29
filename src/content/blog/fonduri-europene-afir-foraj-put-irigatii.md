@@ -30,9 +30,3 @@ Un proiect AFIR presupune, de obicei, un deviz estimativ depus odată cu cererea
 - **Un consultant acreditat AFIR**, dacă nu ești familiarizat cu procesul de depunere — micile greșeli de documentație sunt motivul cel mai frecvent de respingere.
 
 Pentru context tehnic despre diferența dintre un puț de irigații și unul de apă potabilă, vezi și [articolul dedicat acestui subiect](/blog/put-irigatii-vs-put-apa-potabila/).
-
-## Programează o detecție
-
-[Solicită o ofertă](/contact/) sau scrie-ne direct pe
-[WhatsApp](https://wa.me/40774347851?text=Bun%C4%83%2C%20vreau%20o%20detec%C8%9Bie.%20Localitate%3A%20___%2C%20suprafa%C8%9B%C4%83%20teren%20aprox.%3A%20___%20mp) pentru o
-programare. Vezi și detalii complete despre [serviciul nostru de detecție a apei subterane](/servicii/).

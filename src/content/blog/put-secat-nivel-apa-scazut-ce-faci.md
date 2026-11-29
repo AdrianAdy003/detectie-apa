@@ -36,9 +36,3 @@ Un test simplu: oprește pompa complet timp de câteva ore și verifică dacă n
 - **Verifici adâncimea și poziția pompei** — uneori simpla coborâre a pompei mai aproape de baza puțului rezolvă problema, dacă apa există, dar la un nivel mai jos.
 - **Iei în calcul un puț nou, forat mai adânc**, într-un strat acvifer mai stabil, mai puțin sensibil la secetele sezoniere — aici intervine o evaluare geoelectrică, exact pentru a nu fora din nou "pe noroc".
 - **Verifici adâncimea recomandată pentru zona ta** — am scris despre asta [în acest ghid](/blog/ce-adancime-trebuie-sa-aiba-un-put/).
-
-## Programează o detecție
-
-[Solicită o ofertă](/contact/) sau scrie-ne direct pe
-[WhatsApp](https://wa.me/40774347851?text=Bun%C4%83%2C%20vreau%20o%20detec%C8%9Bie.%20Localitate%3A%20___%2C%20suprafa%C8%9B%C4%83%20teren%20aprox.%3A%20___%20mp) pentru o
-programare. Vezi și detalii complete despre [serviciul nostru de detecție a apei subterane](/servicii/).

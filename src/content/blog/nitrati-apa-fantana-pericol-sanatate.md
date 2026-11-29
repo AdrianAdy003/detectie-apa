@@ -28,9 +28,3 @@ Singurul mod sigur este o **analiză de laborator**. Dacă locuiești lângă un
 ## Ce faci dacă ai nitrați peste limită
 
 Fierberea apei **nu elimină nitrații** — dimpotrivă, concentrația lor poate crește ușor prin evaporarea apei. Soluțiile care chiar funcționează sunt filtrarea prin **osmoză inversă**, discutată [în articolul dedicat](/blog/osmoza-inversa-apa-put/), sau schimbul ionic specializat pentru nitrați. Dacă sursa e o fântână sapată manual, aproape de suprafață, merită luată în calcul și opțiunea unui puț forat mai adânc, unde riscul de contaminare cu nitrați din infiltrații de suprafață e semnificativ mai mic.
-
-## Programează o detecție
-
-[Solicită o ofertă](/contact/) sau scrie-ne direct pe
-[WhatsApp](https://wa.me/40774347851?text=Bun%C4%83%2C%20vreau%20o%20detec%C8%9Bie.%20Localitate%3A%20___%2C%20suprafa%C8%9B%C4%83%20teren%20aprox.%3A%20___%20mp) pentru o
-programare. Vezi și detalii complete despre [serviciul nostru de detecție a apei subterane](/servicii/).

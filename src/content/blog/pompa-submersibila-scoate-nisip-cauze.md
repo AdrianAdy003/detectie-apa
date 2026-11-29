@@ -29,9 +29,3 @@ Apa curge cu nisip fin, apometrul se înfundă des sau electrocasnicele "prind" 
 ## Când problema nu ține doar de pompă
 
 Dacă nisipul apare brusc, după ani de funcționare normală, poate fi semn de degradare a filtrului puțului sau de o schimbare în structura solului din jur — merită o verificare de specialitate, nu doar o schimbare de pompă. Pentru întreținere generală a puțului, vezi și [ghidul nostru dedicat](/blog/cum-se-intretine-un-put-forat/), iar dacă nu ești sigur ce tip de pompă ai sau care se potrivește mai bine situației tale, vezi [comparația dintre pompa submersibilă și cea de suprafață](/blog/pompa-submersibila-vs-pompa-de-suprafata/).
-
-## Programează o detecție
-
-[Solicită o ofertă](/contact/) sau scrie-ne direct pe
-[WhatsApp](https://wa.me/40774347851?text=Bun%C4%83%2C%20vreau%20o%20detec%C8%9Bie.%20Localitate%3A%20___%2C%20suprafa%C8%9B%C4%83%20teren%20aprox.%3A%20___%20mp) pentru o
-programare. Vezi și detalii complete despre [serviciul nostru de detecție a apei subterane](/servicii/).

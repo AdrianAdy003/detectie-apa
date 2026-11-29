@@ -50,8 +50,3 @@ Dacă vrei să vezi cum se încadrează hidroforul în bugetul total al unui sis
 ## Întreținere de bază
 
 Verifică periodic presiunea din instalație și starea manometrului, ascultă dacă pompa pornește prea des (semn posibil de pierdere de presiune sau membrană defectă la rezervor) și protejează instalația de îngheț pe timp de iarnă. Pentru o listă mai completă de verificări pentru întregul sistem, vezi [articolul despre întreținerea unui puț forat](/blog/cum-se-intretine-un-put-forat/).
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

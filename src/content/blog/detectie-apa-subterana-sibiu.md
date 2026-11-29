@@ -51,8 +51,3 @@ factorii care influențează prețul final sunt detaliați în articolul despre
 [cât costă un foraj de puț de apă](/blog/pret-foraj-put-apa/). Mai ales pe terenurile din
 Mărginimea Sibiului, unde accesul poate fi mai dificil, merită cerută o ofertă scrisă, detaliată —
 vezi [ce să întrebi o firmă de foraj](/blog/cum-alegi-firma-de-foraj/) înainte de semnare.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciul nostru de detecție a apei subterane](/servicii/) sau
-[contactează-ne](/contact/) direct pentru o programare.

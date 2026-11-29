@@ -47,8 +47,3 @@ Nu promitem minuni — [nici metoda noastră nu garantează 100% găsirea apei](
 ## Concluzie
 
 Dacă vrei să sapi o fântână sau un puț bazându-te pe noroc și tradiție, nuiaua de alun rămâne o opțiune — la fel de sigură ca aruncatul unei monede. Dacă vrei însă o decizie informată, bazată pe măsurători reale, o evaluare geoelectrică îți oferă exact atât: date, nu presupuneri.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

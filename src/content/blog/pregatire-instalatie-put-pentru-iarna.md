@@ -30,9 +30,3 @@ Da și nu. Pompa submersibilă, montată sub nivelul apei în puț, e de regulă
 ## O verificare bună de făcut acum, nu în ianuarie
 
 Dacă ai avut probleme de presiune sau zgomote ciudate la hidrofor în ultimele luni, toamna e momentul să le rezolvi, nu să le lași "pe mai târziu" — o componentă deja slăbită cedează mult mai ușor la primul îngheț serios. Pentru verificări generale de întreținere a puțului, înainte de sezonul rece, vezi și [ghidul nostru de întreținere](/blog/cum-se-intretine-un-put-forat/).
-
-## Programează o detecție
-
-[Solicită o ofertă](/contact/) sau scrie-ne direct pe
-[WhatsApp](https://wa.me/40774347851?text=Bun%C4%83%2C%20vreau%20o%20detec%C8%9Bie.%20Localitate%3A%20___%2C%20suprafa%C8%9B%C4%83%20teren%20aprox.%3A%20___%20mp) pentru o
-programare. Vezi și detalii complete despre [serviciul nostru de detecție a apei subterane](/servicii/).

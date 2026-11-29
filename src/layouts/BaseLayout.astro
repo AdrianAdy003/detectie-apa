@@ -72,7 +72,8 @@ const ogImageURL = new URL(image ?? '/og-image.png', SITE_URL).toString();
             const href = target.getAttribute('href') || '';
             const eventName = href.startsWith('tel:') ? 'click_telefon' : 'click_whatsapp';
             if (typeof window.gtag === 'function') {
-              window.gtag('event', eventName, { page_path: window.location.pathname });
+              const ctaLocation = target.closest('[data-cta]')?.getAttribute('data-cta') || 'altul';
+              window.gtag('event', eventName, { page_path: window.location.pathname, cta_location: ctaLocation });
             }
           });
         </script>

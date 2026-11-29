@@ -30,8 +30,3 @@ Vezi și articolul despre [detecția apei subterane în județul Bistrița-Năs�
 ## Cost și disponibilitate
 
 Costul standard al unei evaluări este de 500 lei, detaliat pe pagina de [Termeni și condiții](/termeni-si-conditii/).
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

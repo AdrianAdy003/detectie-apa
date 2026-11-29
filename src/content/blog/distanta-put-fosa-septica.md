@@ -37,8 +37,3 @@ Se întâmplă des, mai ales pe loturi mai mici din zone rezidențiale. Câteva 
 ## Cum te ajută o evaluare geoelectrică în planificare
 
 Aici intervenim noi: o [evaluare geoelectrică](/cum-functioneaza/) îți arată din timp unde există probabilitate reală de apă, astfel încât să poți planifica poziția puțului și a fosei septice împreună, cu distanțele legale respectate de la bun început — nu să ajungi să alegi între "unde e apa" și "unde am voie să pun fosa". Pentru mai multe criterii practice de amplasare, dincolo de aspectul legal, avem și [un articol dedicat despre unde amplasezi puțul pe teren](/blog/unde-amplasezi-putul-pe-teren/).
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

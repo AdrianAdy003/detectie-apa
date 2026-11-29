@@ -39,8 +39,3 @@ semnare.
 ## Cost și programare
 
 Costul standard al unei evaluări este de 500 lei, detaliat pe pagina de [Termeni și condiții](/termeni-si-conditii/). Programarea se face direct, telefonic sau prin WhatsApp.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

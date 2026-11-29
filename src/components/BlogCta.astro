@@ -1,0 +1,59 @@
+---
+// Casetă de conversie afișată automat la finalul fiecărui articol de blog.
+import {
+  PHONE_DISPLAY,
+  PHONE_E164,
+  WHATSAPP_URL,
+  SERVICE_PRICE_LEI,
+  OPENING_HOURS_DISPLAY,
+  RESPONSE_TIME_TEXT,
+} from '../config';
+---
+
+<aside class="blog-cta" data-cta="final-articol" aria-labelledby="blog-cta-title">
+  <h2 id="blog-cta-title">Plănuiești un foraj sau o fântână nouă?</h2>
+  <p>
+    Află înainte unde merită să forezi. Evaluare geoelectrică la <strong>{SERVICE_PRICE_LEI} lei</strong>,
+    preț fix: deplasare, măsurători în teren și raport cu punctul recomandat și adâncimea estimată
+    (<a href="/exemplu-raport-detectie-apa.pdf" target="_blank" rel="noopener noreferrer">vezi un exemplu de raport</a>).
+  </p>
+  <div class="blog-cta-actions">
+    <a class="btn btn-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Scrie-ne pe WhatsApp</a>
+    <a class="btn btn-outline" href={`tel:${PHONE_E164}`}>Sună: {PHONE_DISPLAY}</a>
+    <a class="blog-cta-form" href="/contact/">sau lasă-ne datele, te sunăm noi</a>
+  </div>
+  <p class="blog-cta-note">{RESPONSE_TIME_TEXT} · {OPENING_HOURS_DISPLAY}</p>
+</aside>
+
+<style>
+  .blog-cta {
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    background: var(--color-primary-light);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-primary);
+    border-radius: 0.75rem;
+  }
+
+  .blog-cta h2 {
+    margin-top: 0;
+  }
+
+  .blog-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    margin-block: 1rem 0.5rem;
+  }
+
+  .blog-cta-form {
+    font-size: 0.95rem;
+  }
+
+  .blog-cta-note {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+</style>

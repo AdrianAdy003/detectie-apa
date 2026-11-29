@@ -30,8 +30,3 @@ Gustul sau mirosul de pământ, de unul singur, nu indică automat un pericol pe
 **Filtrarea cu cărbune activ** este soluția cea mai eficientă pentru gustul și mirosul de pământ — cărbunele activ reține foarte bine compușii organici responsabili de acest miros, fără să fie nevoie de o investiție la fel de mare ca o [osmoză inversă](/blog/osmoza-inversa-apa-put/).
 
 Dacă analiza arată și contaminare bacteriologică, tratamentul potrivit e diferit — de regulă dezinfecție, nu doar filtrare cu cărbune activ.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

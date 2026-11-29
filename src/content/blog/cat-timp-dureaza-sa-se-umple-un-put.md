@@ -31,8 +31,3 @@ Semnul clar e apa care rămâne limpede constant, nu doar pentru câteva minute 
 ## Dacă apa rămâne tulbure mult timp după denisipare
 
 Dacă ai trecut de perioada obișnuită de denisipare și apa tot nu se limpezește, poate fi vorba de o problemă de execuție — un filtru necorespunzător tipului de sol, sau o pompă prost dimensionată pentru capacitatea reală a puțului. Merită verificată instalația de un specialist, nu doar continuată pomparea la nesfârșit.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

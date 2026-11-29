@@ -54,8 +54,3 @@ este esențială, iar rezultatul rămâne o estimare, nu o certitudine absolută
 Rezistivitatea electrică este, în esență, "amprenta" pe care apa o lasă în comportamentul
 electric al solului. Măsurând-o corect, putem oferi o recomandare informată pentru punctul de
 foraj — fără presupuneri și fără intervenție asupra terenului.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciul nostru de detecție a apei subterane](/servicii/) sau
-[contactează-ne](/contact/) direct pentru o programare.

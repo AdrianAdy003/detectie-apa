@@ -37,8 +37,3 @@ Alegerea exactă depinde de concentrația de fier și mangan din apa ta (aflată
 ## E periculos să bei apă cu fier sau mangan?
 
 În concentrații mici, fierul nu e considerat un risc major pentru sănătate — problema e mai degrabă una estetică și practică (gust, culoare, pete, uzura instalațiilor). Manganul, însă, în concentrații ridicate și pe termen lung, poate ridica probleme de sănătate, motiv în plus pentru care o analiză a apei merită făcută, nu doar presupusă.
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

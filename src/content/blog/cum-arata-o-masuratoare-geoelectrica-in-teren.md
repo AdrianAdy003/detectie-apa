@@ -31,8 +31,3 @@ Datele culese sunt procesate în timp real și afișate ca o hartă color, secț
 Nu suntem singurii care oferim "detecție apă" — dar diferența reală stă în ce echipament se folosește și cum se interpretează datele. O hartă de rezistivitate corect citită nu e o presupunere sau o senzație, ci o măsurătoare cu numere concrete, comparabile între ele pe aceeași linie de teren.
 
 Dacă vrei să înțelegi și partea de fizică din spatele metodei, sau cum se compară cu un foraj de probă direct, vezi [rezistivitate electrică a solului](/blog/rezistivitate-electrica-a-solului/) și [foraj de probă vs. detecție geoelectrică](/blog/foraj-de-proba-vs-detectie-geoelectrica/).
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.

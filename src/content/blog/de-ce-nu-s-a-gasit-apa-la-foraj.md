@@ -44,8 +44,3 @@ Uneori apa există, dar nu ajunge la suprafață din cauza unui tubaj montat gre
 ## Cum previi să ți se mai întâmple
 
 Cel mai simplu răspuns: o evaluare înainte de foraj, nu după. Costă mult mai puțin decât un foraj de probă și îți oferă o recomandare bazată pe date, nu pe presupuneri — așa cum explicăm și în [comparația dintre foraj de probă și detecție geoelectrică](/blog/foraj-de-proba-vs-detectie-geoelectrica/). Iar dacă te întrebi ce se întâmplă în situația (rară, dar posibilă) în care nici evaluarea noastră nu identifică un punct viabil, [răspundem onest și la asta în secțiunea de întrebări frecvente](/intrebari-frecvente/#ce-se-intampla-daca-evaluarea-nu-gaseste-un-punct-viabil-cu-apa).
-
-## Programează o detecție
-
-Vezi detalii despre [serviciile noastre](/servicii/) sau [contactează-ne](/contact/) direct
-pentru o programare.
