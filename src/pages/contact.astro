@@ -9,6 +9,8 @@ import {
   SERVICE_AREAS,
   WEB3FORMS_ACCESS_KEY,
   SITE_URL,
+  OPENING_HOURS_DISPLAY,
+  RESPONSE_TIME_TEXT,
 } from '../config';
 
 const title = 'Contact';
@@ -30,6 +32,7 @@ const jsonLd = [
       Cel mai rapid ne găsești pe WhatsApp. Îți răspundem cu detalii despre disponibilitate și
       costul unei evaluări.
     </p>
+    <p><strong>{RESPONSE_TIME_TEXT}.</strong> Program: {OPENING_HOURS_DISPLAY}.</p>
   </section>
 
   <section class="container card-grid">
@@ -58,7 +61,7 @@ const jsonLd = [
 
   <section class="container">
     <h2>Sau lasă-ne datele tale</h2>
-    <p>Completezi în 30 de secunde, te sunăm noi înapoi.</p>
+    <p>Completezi în 30 de secunde, te sunăm noi înapoi în aceeași zi.</p>
 
     <form class="contact-form card" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />

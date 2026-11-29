@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { localBusinessJsonLd } from '../lib/jsonld';
-import { WHATSAPP_URL, SERVICE_AREAS, MAX_DEPTH_METERS, SERVICE_PRICE_LEI, GOOGLE_BUSINESS_PROFILE_URL } from '../config';
+import { WHATSAPP_URL, SERVICE_AREAS, MAX_DEPTH_METERS, SERVICE_PRICE_LEI, GOOGLE_BUSINESS_PROFILE_URL, RESPONSE_TIME_TEXT } from '../config';
 import Testimonials from '../components/Testimonials.astro';
 import { getCollection } from 'astro:content';
 
@@ -37,6 +37,7 @@ const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
             </a>
           </li>
           <li>Fără foraj de probă</li>
+          <li>{RESPONSE_TIME_TEXT}</li>
           <li>De la {SERVICE_PRICE_LEI} lei / detecție</li>
           <li>Până la {MAX_DEPTH_METERS} m adâncime</li>
           <li>{SERVICE_AREAS.join(', ')}</li>

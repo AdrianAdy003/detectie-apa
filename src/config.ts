@@ -38,7 +38,19 @@ export const COMPANY_ADDRESS_COUNTRY = 'RO';
 export const GOOGLE_BUSINESS_URL = 'https://g.page/r/Cf7mR1sR-H5LEBM/review';
 
 // Link către pagina de profil/rating Google Business (afișat pe badge-ul "5,0 pe Google").
-export const GOOGLE_BUSINESS_PROFILE_URL = 'https://share.google/Cu7fZXh0wvGNx8vis';
+export const GOOGLE_BUSINESS_PROFILE_URL = 'https://share.google/13FHH7vynMFg9xiFj';
+
+// URL stabil al entității Google (Knowledge Graph ID al profilului), folosit în schema `sameAs`.
+// Linkurile share.google redirecționează aici; ID-ul nu se schimbă, spre deosebire de parametrii din share.
+export const GOOGLE_ENTITY_URL = 'https://www.google.com/search?kgmid=/g/11zxmb1r30';
+
+// Program de lucru. Duminica: închis.
+export const OPENING_HOURS = [
+  { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' },
+  { days: ['Saturday'], opens: '08:00', closes: '16:00' },
+];
+export const OPENING_HOURS_DISPLAY = 'L–V 8–18, S 8–16';
+export const RESPONSE_TIME_TEXT = 'Răspundem în aceeași zi';
 
 // Formular de contact — Web3Forms (gratuit, fără card). Obții cheia pe web3forms.com,
 // introducând emailul firmei — primești access key-ul instant. Înlocuiește placeholder-ul de mai jos.

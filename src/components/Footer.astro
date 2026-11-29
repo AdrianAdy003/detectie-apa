@@ -8,6 +8,8 @@ import {
   SERVICE_AREAS,
   LEGAL_ENTITY_NAME,
   COMPANY_CUI,
+  OPENING_HOURS_DISPLAY,
+  RESPONSE_TIME_TEXT,
 } from '../config';
 
 const year = new Date().getFullYear();
@@ -23,6 +25,7 @@ const year = new Date().getFullYear();
     <div>
       <p><a href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a></p>
       <p><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+      <p>Program: {OPENING_HOURS_DISPLAY}<br />{RESPONSE_TIME_TEXT}</p>
     </div>
 
     <nav aria-label="Navigare footer">

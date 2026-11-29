@@ -8,7 +8,9 @@ import {
   COMPANY_ADDRESS_LOCALITY,
   COMPANY_ADDRESS_COUNTRY,
   SERVICE_PRICE_LEI,
-  GOOGLE_BUSINESS_URL,
+  GOOGLE_ENTITY_URL,
+  GOOGLE_BUSINESS_PROFILE_URL,
+  OPENING_HOURS,
   LEGAL_ENTITY_NAME,
   COMPANY_CUI,
 } from '../config';
@@ -16,11 +18,24 @@ import {
 export function localBusinessJsonLd() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': 'ProfessionalService',
+    '@id': `${SITE_URL}/#business`,
     name: COMPANY_NAME,
     legalName: LEGAL_ENTITY_NAME,
     taxID: COMPANY_CUI,
     url: SITE_URL,
+    logo: new URL('/logo.svg', SITE_URL).toString(),
+    image: [
+      new URL('/hero-teren.webp', SITE_URL).toString(),
+      new URL('/og-image.png', SITE_URL).toString(),
+    ],
+    openingHoursSpecification: OPENING_HOURS.map((slot) => ({
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: slot.days,
+      opens: slot.opens,
+      closes: slot.closes,
+    })),
+    hasMap: GOOGLE_BUSINESS_PROFILE_URL,
     telephone: PHONE_E164,
     email: CONTACT_EMAIL,
     priceRange: `${SERVICE_PRICE_LEI} RON`,
@@ -33,7 +48,7 @@ export function localBusinessJsonLd() {
       '@type': 'City',
       name: zone,
     })),
-    sameAs: [GOOGLE_BUSINESS_URL],
+    sameAs: [GOOGLE_ENTITY_URL],
   };
 }
 
@@ -58,7 +73,8 @@ export function serviceJsonLd() {
     '@type': 'Service',
     serviceType: 'Detecție geoelectrică a apei subterane',
     provider: {
-      '@type': 'LocalBusiness',
+      '@type': 'ProfessionalService',
+      '@id': `${SITE_URL}/#business`,
       name: COMPANY_NAME,
       telephone: PHONE_E164,
       email: CONTACT_EMAIL,
