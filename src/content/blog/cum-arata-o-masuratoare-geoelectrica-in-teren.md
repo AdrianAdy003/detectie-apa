@@ -5,6 +5,7 @@ pubDate: 2026-09-16
 author: "Echipa Detecție Apă"
 image: "/blog/masuratoare-geoelectrica-in-teren.webp"
 imageAlt: "Harta de rezistivitate electrică afișată pe ecranul echipamentului, în timpul unei măsurători reale de teren"
+category: "detectie"
 ---
 
 Am scris deja despre [principiul fizic din spatele metodei geoelectrice](/blog/rezistivitate-electrica-a-solului/), dar rareori arătăm cum arată, de fapt, o măsurătoare pe teren. Pozele de mai jos sunt dintr-o evaluare recentă, nu ilustrații — așa arată echipamentul și rezultatele lui în realitate.

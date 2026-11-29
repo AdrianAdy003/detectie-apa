@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Mediaș"
 description: "Ce înseamnă pentru un foraj de apă faptul că zona Mediaș stă pe una dintre cele mai bogate regiuni de zăcăminte de gaze naturale din România."
 pubDate: 2026-09-08
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Mediașul e cunoscut, la nivel național, ca unul dintre centrele importante ale industriei gazelor naturale din România — Bazinul Transilvaniei, în care se află orașul, găzduiește peste 100 de zăcăminte de gaz și găzduiește aproximativ 75% din resursele de gaze naturale ale țării, concentrate mai ales în județele Mureș și Sibiu. Această particularitate spune ceva important despre structura geologică de sub picioarele noastre.

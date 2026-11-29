@@ -5,6 +5,7 @@ pubDate: 2026-03-10
 author: "Echipa Detecție Apă"
 image: "/blog/cat-costa-detectia-apei-subterane.svg"
 imageAlt: "Comparație vizuală între un foraj la întâmplare cu bani pierduți și o detecție geoelectrică precisă a apei subterane"
+category: "costuri"
 ---
 
 Una dintre primele întrebări pe care le primim este, firesc, legată de cost. Mai jos explicăm

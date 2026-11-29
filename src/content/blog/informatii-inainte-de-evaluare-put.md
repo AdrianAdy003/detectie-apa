@@ -5,6 +5,7 @@ pubDate: 2026-09-25
 author: "Echipa Detecție Apă"
 image: "/blog/informatii-inainte-de-evaluare-put.png"
 imageAlt: "Proprietar și tehnician verificând împreună o listă de pregătire pe teren, înainte de o evaluare geoelectrică"
+category: "detectie"
 ---
 
 O evaluare geoelectrică decurge mai repede și mai clar atunci când câteva informații sunt

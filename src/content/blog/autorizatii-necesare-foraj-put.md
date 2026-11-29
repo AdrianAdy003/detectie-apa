@@ -5,6 +5,7 @@ pubDate: 2026-08-18
 author: "Echipa Detecție Apă"
 image: "/blog/autorizatii-necesare-foraj-put.webp"
 imageAlt: "Dosar cu documente ștampilate și hartă cu locația forajului, cu o instalație de foraj în fundal"
+category: "planificare-foraj"
 ---
 
 Una dintre întrebările pe care mulți proprietari le lasă pe ultimul loc este cea legată de acte:

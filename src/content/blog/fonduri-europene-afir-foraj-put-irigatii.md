@@ -5,6 +5,7 @@ pubDate: 2026-10-14
 author: "Echipa Detecție Apă"
 image: "/blog/fonduri-europene-afir-foraj-put-irigatii.webp"
 imageAlt: "Puț conectat la un sistem de irigații prin aspersiune pe un câmp cultivat, cu simbolul fondurilor europene și un document aprobat"
+category: "costuri"
 ---
 
 Dacă ai o fermă mică sau o gospodărie cu teren agricol, probabil ai auzit deja de fondurile europene prin AFIR pentru irigații. Ce e mai puțin cunoscut e că, în multe dintre aceste scheme, **forajul unui puț propriu pentru irigații poate fi inclus ca și cheltuială eligibilă** — nu ca investiție principală, ci ca parte a unui proiect mai amplu de modernizare a fermei.

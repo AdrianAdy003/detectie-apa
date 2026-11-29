@@ -5,6 +5,7 @@ pubDate: 2026-09-12
 author: "Echipa Detecție Apă"
 image: "/blog/apa-dura-put-semne-solutii.svg"
 imageAlt: "Comparație între o conductă cu depuneri de calcar și una curată, tratată cu un dedurizator"
+category: "calitatea-apei"
 ---
 
 Ai observat un strat alb-cenușiu pe robinete, pe cada de duș sau în interiorul ceainicului? Săpunul nu prea face spumă, iar după duș pielea parcă rămâne "trasă"? Sunt semnele clasice ale apei dure — o problemă extrem de comună la apa de puț, dar din fericire una dintre cele mai ușor de rezolvat.

@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Reghin"
 description: "Cum influențează poziția Reghinului, la întâlnirea văii Mureșului cu valea Gurghiului și cu lanțul vulcanic din apropiere, terenurile din zonă."
 pubDate: 2026-09-07
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Reghinul se află într-un punct geografic aparte: la intersecția dintre valea Mureșului și valea Gurghiului, chiar la limita dintre câmpia joasă a Mureșului și lanțul vulcanic al Munților Gurghiu și Călimani. Această poziție, la întretăierea a două văi și a două tipuri de relief, face ca terenurile din zonă să nu urmeze o singură "rețetă" geologică.

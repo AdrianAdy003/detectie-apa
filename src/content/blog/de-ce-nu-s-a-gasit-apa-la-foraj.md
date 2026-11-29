@@ -5,6 +5,7 @@ pubDate: 2026-08-27
 author: "Echipa Detecție Apă"
 image: "/blog/de-ce-nu-s-a-gasit-apa-la-foraj.webp"
 imageAlt: "Foraj eșuat fără apă, comparat cu o evaluare geoelectrică ce localizează vena de apă"
+category: "planificare-foraj"
 ---
 
 Dacă ai plătit deja un foraj și te-ai trezit cu o gaură uscată în pământ, știm cât de frustrant e — și, din păcate, e o situație mult mai des întâlnită decât ai crede. Vestea bună e că aproape întotdeauna există o explicație clară, și aproape la fel de des există și o soluție. Hai să le luăm pe rând.

@@ -5,6 +5,7 @@ pubDate: 2026-10-12
 author: "Echipa Detecție Apă"
 image: "/blog/nitrati-apa-fantana-pericol-sanatate.webp"
 imageAlt: "Fântână lângă un câmp cultivat cu infiltrare de nutrienți spre apa subterană, alături de un pahar cu apă limpede testată în laborator"
+category: "calitatea-apei"
 ---
 
 Apa pare limpede, nu are gust sau miros ciudat, dar asta nu înseamnă automat că e sigură de băut. Nitrații sunt exact genul de contaminant pe care nu îl poți detecta singur, acasă, fără o analiză — și, din păcate, sunt mult mai răspândiți în fântânile din România decât și-ar imagina majoritatea oamenilor.

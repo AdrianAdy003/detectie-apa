@@ -5,6 +5,7 @@ pubDate: 2026-09-14
 author: "Echipa Detecție Apă"
 image: "/blog/osmoza-inversa-apa-put.webp"
 imageAlt: "Sistem de osmoză inversă montat sub chiuvetă, cu cele trei filtre în cascadă"
+category: "calitatea-apei"
 ---
 
 Dacă ai căutat vreodată soluții pentru apă de puț cu gust neplăcut sau cu parametri peste limită, sigur ai dat peste termenul "osmoză inversă" — poate cea mai avansată tehnologie de filtrare disponibilă la scară casnică. Dar merită ea investiția pentru orice puț, sau doar în anumite situații?

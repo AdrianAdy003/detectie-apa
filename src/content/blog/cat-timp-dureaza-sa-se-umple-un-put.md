@@ -5,6 +5,7 @@ pubDate: 2026-08-31
 author: "Echipa Detecție Apă"
 image: "/blog/cat-timp-dureaza-sa-se-umple-un-put.webp"
 imageAlt: "Secțiune printr-un puț forat în care apa subterană pătrunde prin filtru și ridică nivelul din coloană"
+category: "put-si-echipamente"
 ---
 
 Forajul s-a terminat, dar apa care iese e tulbure, cu nisip, și te întrebi dacă ceva a mers prost. Vestea bună: în majoritatea cazurilor, e complet normal. Iată la ce să te aștepți.

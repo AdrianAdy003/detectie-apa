@@ -5,6 +5,7 @@ pubDate: 2026-09-13
 author: "Echipa Detecție Apă"
 image: "/blog/cum-citesti-buletin-analiza-apa.webp"
 imageAlt: "Buletin de analiză a apei cu parametri verificați și un pahar de apă alături"
+category: "calitatea-apei"
 ---
 
 Ai primit rezultatele analizei de apă și te uiți la un tabel plin de simboluri chimice, cifre și unități de măsură pe care nu le-ai mai văzut de la ora de chimie din liceu? Nu ești singurul — un buletin de analiză pare complicat, dar odată ce înțelegi logica din spatele lui, devine ușor de citit.

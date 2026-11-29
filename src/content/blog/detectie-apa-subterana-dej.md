@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Dej"
 description: "Cum influențează confluența Someșul Mare - Someșul Mic terenurile din zona Dej, și ce contează diferit între lunca râului și terenurile mai înalte."
 pubDate: 2026-09-03
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Dej se află chiar în punctul unde Someșul Mic — venit din Munții Apuseni — se unește cu Someșul Mare, care coboară din Munții Rodnei, pentru a forma Someșul propriu-zis, al cincilea râu ca mărime din România. Această poziție de confluență face ca terenurile din zona Dej să nu fie deloc uniforme din punct de vedere hidrogeologic.

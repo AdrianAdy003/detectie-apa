@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Alba Iulia"
 description: "Ce sunt terasele Mureșului din zona Alba Iulia și de ce nivelul terenului față de râu poate schimba complet situația apei subterane."
 pubDate: 2026-09-04
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Valea Mureșului din dreptul Alba Iuliei este cunoscută în geografia regiunii pentru terasele sale bine conturate — niveluri succesive de teren, formate de-a lungul a mii de ani pe măsură ce râul și-a tot schimbat albia, în general spre nord. Cercetările din zonă au identificat până la șapte-opt astfel de niveluri de terasă, de la doar 5-6 metri deasupra luncii actuale, până la peste 90 de metri.

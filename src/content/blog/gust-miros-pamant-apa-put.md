@@ -5,6 +5,7 @@ pubDate: 2026-09-15
 author: "Echipa Detecție Apă"
 image: "/blog/gust-miros-pamant-apa-put.webp"
 imageAlt: "Secțiune de sol cu rădăcini și frunze în descompunere lângă un puț, alături de un filtru cu cărbune activ"
+category: "calitatea-apei"
 ---
 
 Apa e limpede, nu miroase a sulf, dar tot are ceva ce nu-ți place — un gust sau un miros ușor de pământ, de mucegai, aproape ca într-o pivniță. Nu e aceeași problemă cu mirosul de ou stricat (despre care am scris [într-un articol separat](/blog/miros-de-ou-stricat-apa-put/)), ci una cu o cauză complet diferită.

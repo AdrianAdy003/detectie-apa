@@ -4,16 +4,32 @@ import BlogCta from '../../components/BlogCta.astro';
 import { getCollection, render } from 'astro:content';
 import { blogPostingJsonLd, breadcrumbListJsonLd } from '../../lib/jsonld';
 import { publicImageSize } from '../../lib/imageSize';
+import { blogCategory } from '../../data/blogCategories';
+import { ZONES } from '../../data/zones';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
   return posts.map((post) => ({
     params: { slug: post.id },
-    props: { post },
+    props: { post, allPosts: posts },
   }));
 }
 
-const { post } = Astro.props;
+const { post, allPosts } = Astro.props;
+const category = blogCategory(post.data.category);
+
+// Articole similare: aceeași categorie, cele mai recente. La articolele pe localități,
+// orașele din același județ au prioritate, iar pagina județului e legată separat.
+const zone = ZONES.find((z) => z.cities.some((c) => c.slug === post.id));
+const sameCounty = new Set(zone?.cities.map((c) => c.slug) ?? []);
+const related = allPosts
+  .filter((p) => p.id !== post.id && p.data.category === post.data.category)
+  .sort(
+    (a, b) =>
+      Number(sameCounty.has(b.id)) - Number(sameCounty.has(a.id)) ||
+      b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+  )
+  .slice(0, 3);
 const { Content } = await render(post);
 
 const coverSize = post.data.image ? await publicImageSize(post.data.image) : null;
@@ -37,6 +53,7 @@ const jsonLd = [
   breadcrumbListJsonLd([
     { name: 'Acasă', path: '/' },
     { name: 'Blog', path: '/blog/' },
+    { name: category.label, path: `/blog/#${category.id}` },
     { name: post.data.title, path },
   ]),
 ];
@@ -54,6 +71,10 @@ const jsonLd = [
 >
   <article class="container prose">
     <header class="page-header">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Acasă</a> › <a href="/blog/">Blog</a> ›{' '}
+        <a href={`/blog/#${category.id}`}>{category.label}</a>
+      </nav>
       <h1>{post.data.title}</h1>
       <p class="post-meta">
         {post.data.pubDate.toLocaleDateString('ro-RO', { year: 'numeric', month: 'long', day: 'numeric' })}
@@ -72,5 +93,50 @@ const jsonLd = [
     )}
     <Content />
     <BlogCta />
+
+    {(related.length > 0 || zone) && (
+      <section class="related" aria-labelledby="related-title">
+        <h2 id="related-title">Articole similare</h2>
+        <ul>
+          {zone && (
+            <li>
+              <a href={`/zone/${zone.slug}/`}>Detecție apă subterană în {zone.county}</a>
+            </li>
+          )}
+          {related.map((p) => (
+            <li>
+              <a href={`/blog/${p.id}/`}>{p.data.title}</a>
+            </li>
+          ))}
+        </ul>
+        <p><a href={`/blog/#${category.id}`}>Toate articolele din „{category.label}” →</a></p>
+      </section>
+    )}
   </article>
 </BaseLayout>
+
+<style>
+  .breadcrumbs {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0.5rem;
+  }
+
+  .related {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .related h2 {
+    margin-top: 0;
+  }
+
+  .related ul {
+    padding-left: 1.2rem;
+  }
+
+  .related li {
+    margin-bottom: 0.4rem;
+  }
+</style>

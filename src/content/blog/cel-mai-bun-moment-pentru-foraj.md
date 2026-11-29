@@ -5,6 +5,7 @@ pubDate: 2026-08-18
 author: "Echipa Detecție Apă"
 image: "/blog/cel-mai-bun-moment-pentru-foraj.webp"
 imageAlt: "Instalație de foraj pe un teren, pe fundalul celor patru anotimpuri"
+category: "planificare-foraj"
 ---
 
 "Când e cel mai bine să fac forajul — primăvara, vara, toamna?" este o întrebare frecventă,

@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Avrig"
 description: "Ce înseamnă pentru un teren din Avrig faptul că orașul stă la poalele Munților Făgăraș, într-o zonă cu diferențe de altitudine de peste 2000 de metri."
 pubDate: 2026-09-09
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Avrig se află într-un adevărat amfiteatru natural, în partea vestică a Depresiunii Făgărașului, exact acolo unde Munții Făgăraș coboară brusc spre valea Oltului — o diferență de altitudine de la aproximativ 2.500 m, în creste precum Suru sau Ciortea, până la 350 m, în zona locuită. Puține orașe din regiune au un contrast de relief atât de pronunțat pe o distanță atât de mică.

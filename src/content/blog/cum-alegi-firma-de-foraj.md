@@ -5,6 +5,7 @@ pubDate: 2026-09-24
 author: "Echipa Detecție Apă"
 image: "/blog/cum-alegi-firma-de-foraj.svg"
 imageAlt: "Proprietar de teren discutând cu o echipă de foraj lângă utilajul de foraj, verificând oferta înainte de semnare"
+category: "planificare-foraj"
 ---
 
 Piața de foraje de puțuri este fragmentată, cu multe firme locale și puține referințe centralizate.

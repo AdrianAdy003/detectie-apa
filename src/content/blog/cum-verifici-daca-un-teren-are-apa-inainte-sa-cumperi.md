@@ -5,6 +5,7 @@ pubDate: 2026-08-20
 author: "Echipa Detecție Apă"
 image: "/blog/cum-verifici-daca-un-teren-are-apa-inainte-sa-cumperi.webp"
 imageAlt: "Tehnician care explică unui cuplu rezultatele măsurătorii geoelectrice pe un teren de vânzare, cu stratul de apă subterană vizibil în secțiune"
+category: "detectie"
 ---
 
 Dacă iei în calcul cumpărarea unui teren pe care vrei să construiești o casă sau o gospodărie,

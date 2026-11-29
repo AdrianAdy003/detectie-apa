@@ -5,6 +5,7 @@ pubDate: 2026-10-17
 author: "Echipa Detecție Apă"
 image: "/blog/pompa-submersibila-scoate-nisip-cauze.webp"
 imageAlt: "Comparație între o pompă submersibilă poziționată greșit, aproape de fundul puțului și antrenând nisip, și una poziționată corect, cu apă curată"
+category: "put-si-echipamente"
 ---
 
 Apa curge cu nisip fin, apometrul se înfundă des sau electrocasnicele "prind" depuneri ciudate la filtru? Dacă ai o pompă submersibilă, problema e, aproape sigur, legată de nisip antrenat direct din puț — una dintre cele mai frecvente plângeri la puțurile forate, mai ales în primele luni de funcționare.

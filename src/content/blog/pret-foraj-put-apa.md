@@ -5,6 +5,7 @@ pubDate: 2026-09-22
 author: "Echipa Detecție Apă"
 image: "/blog/pret-foraj-put-apa.svg"
 imageAlt: "Utilaj de foraj puț cu tubulatură pregătită lângă gaura de foraj, ilustrând costurile unui foraj de apă"
+category: "costuri"
 ---
 
 "Cât costă un foraj?" este, de departe, prima întrebare pe care o primim de la cei care iau în

@@ -5,6 +5,7 @@ pubDate: 2026-08-13
 author: "Echipa Detecție Apă"
 image: "/blog/put-forat-vs-fantana-sapata-manual.webp"
 imageAlt: "Comparație în secțiune între o fântână tradițională din piatră și un puț forat cu tubaj metalic care ajunge la un acvifer mai adânc"
+category: "planificare-foraj"
 ---
 
 Pentru multe gospodării, alegerea nu e doar "unde", ci și "ce fel" de sursă de apă are sens:

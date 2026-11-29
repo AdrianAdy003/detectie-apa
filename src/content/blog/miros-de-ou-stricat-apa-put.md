@@ -5,6 +5,7 @@ pubDate: 2026-08-19
 author: "Echipa Detecție Apă"
 image: "/blog/miros-de-ou-stricat-apa-put.webp"
 imageAlt: "Pahar cu apă de puț din care se ridică un miros neplăcut, cu capul puțului în fundal"
+category: "calitatea-apei"
 ---
 
 Este una dintre cele mai frecvente probleme raportate de proprietarii de puțuri: apa are un miros

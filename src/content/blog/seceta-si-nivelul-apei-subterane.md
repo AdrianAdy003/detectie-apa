@@ -5,6 +5,7 @@ pubDate: 2026-08-20
 author: "Echipa Detecție Apă"
 image: "/blog/seceta-si-nivelul-apei-subterane.webp"
 imageAlt: "Sol crăpat de secetă, cu o secțiune prin teren care arată scăderea nivelului apei subterane față de nivelul anterior"
+category: "detectie"
 ---
 
 Verile secetoase din ultimii ani au făcut din această întrebare una tot mai frecventă: cât de mult

@@ -5,6 +5,7 @@ pubDate: 2026-09-25
 author: "Echipa Detecție Apă"
 image: "/blog/ce-poate-si-ce-nu-poate-arata-o-evaluare-geoelectrica.png"
 imageAlt: "Diagramă simplă arătând zona de interes estimată printr-o evaluare geoelectrică, comparată cu confirmarea reală prin foraj"
+category: "detectie"
 ---
 
 E important să știi, dinainte de o evaluare, exact ce poți afla din ea — și ce nu. Explicăm pe

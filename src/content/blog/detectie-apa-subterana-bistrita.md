@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Bistrița"
 description: "De ce poziția Bistriței, la întâlnirea dintre dealurile Podișului Transilvaniei și amfiteatrul muntos din jur, face terenurile din zonă neuniforme."
 pubDate: 2026-09-10
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Județul Bistrița-Năsăud are un relief dispus practic în trepte, ca un amfiteatru natural: o coroană de munți din Carpații Orientali la nord și est (Rodnei, Suhard, Bârgău, Călimani), o zonă de dealuri și podiș care ocupă circa două treimi din suprafața județului, și o zonă de luncă de-a lungul cursurilor principale de apă. Municipiul Bistrița se află chiar în această zonă intermediară de dealuri, pe cursul râului cu același nume.

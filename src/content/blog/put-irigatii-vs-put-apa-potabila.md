@@ -5,6 +5,7 @@ pubDate: 2026-08-20
 author: "Echipa Detecție Apă"
 image: "/blog/put-irigatii-vs-put-apa-potabila.webp"
 imageAlt: "Livadă cu irigare prin picurare și chiuvetă de bucătărie cu pahar de apă, ambele alimentate din același puț forat"
+category: "planificare-foraj"
 ---
 
 Nu orice puț are același scop, iar asta influențează cum abordăm o evaluare geoelectrică. Un puț

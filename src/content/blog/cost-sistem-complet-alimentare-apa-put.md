@@ -5,6 +5,7 @@ pubDate: 2026-08-20
 author: "Echipa Detecție Apă"
 image: "/blog/cost-sistem-complet-alimentare-apa-put.webp"
 imageAlt: "Secțiune printr-un sistem complet de apă: puț forat cu pompă submersibilă, conductă îngropată, hidrofor, filtre și robinet în casă"
+category: "costuri"
 ---
 
 Costul unui puț nu se oprește la foraj. Ca să ai efectiv apă curentă în casă, sunt mai multe

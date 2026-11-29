@@ -5,6 +5,7 @@ pubDate: 2026-09-01
 author: "Echipa Detecție Apă"
 image: "/blog/pompa-submersibila-vs-pompa-de-suprafata.webp"
 imageAlt: "Comparație în secțiune între o pompă submersibilă montată adânc într-un puț forat și o pompă de suprafață lângă o fântână"
+category: "put-si-echipamente"
 ---
 
 Odată ce puțul e gata, urmează o decizie care influențează direct costul, zgomotul și durata de viață a întregii instalații: ce tip de pompă alegi. Iată diferențele care chiar contează.

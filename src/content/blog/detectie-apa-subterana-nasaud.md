@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Năsăud"
 description: "Cum influențează apropierea de Munții Rodnei, cei mai înalți din Carpații Orientali, terenurile din zona Năsăud, din perspectiva apei subterane."
 pubDate: 2026-09-11
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Năsăudul stă la poalele Munților Rodnei, cel mai înalt masiv din Carpații Orientali, cu vârful Ineu ajungând la 2.279 m. Zona de dealuri din vestul județului — dealurile Suplai, Năsăud și Bistriței — ajunge până la aproximativ 600 m altitudine înainte de a face loc, spre nord, crestelor abrupte ale Rodnei.

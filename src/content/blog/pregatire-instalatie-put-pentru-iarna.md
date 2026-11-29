@@ -5,6 +5,7 @@ pubDate: 2026-10-16
 author: "Echipa Detecție Apă"
 image: "/blog/pregatire-instalatie-put-pentru-iarna.webp"
 imageAlt: "Fântână și hidrofor cu conducte izolate termic, într-un peisaj de iarnă cu ninsoare"
+category: "put-si-echipamente"
 ---
 
 Toamna e momentul potrivit să te gândești la instalația de apă, nu iarna, când înghețul a prins deja o conductă sau un hidrofor neprotejat. Câteva verificări simple, făcute acum, pot evita o reparație costisitoare și câteva zile fără apă în toiul iernii.

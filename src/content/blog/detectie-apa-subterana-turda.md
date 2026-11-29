@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Turda"
 description: "De ce geologia salină și carstul din zona Turda fac o evaluare geoelectrică mai importantă decât în restul județului, și cât costă un foraj de puț."
 pubDate: 2026-09-02
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Turda stă pe un teren cu o poveste geologică aparte: aici se întâlnesc calcarele jurasice dinspre Munții Trascăului cu depozitele de sare și gips formate acum 13-14 milioane de ani, în epoca badeniană. Această combinație face din zona Turda unul dintre cele mai interesante — și mai imprevizibile — terenuri din județul Cluj pentru cine plănuiește un foraj.

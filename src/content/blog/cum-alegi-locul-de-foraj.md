@@ -5,6 +5,7 @@ pubDate: 2026-01-15
 author: "Echipa Detecție Apă"
 image: "/blog/cum-alegi-locul-de-foraj.webp"
 imageAlt: "Gospodărie cu livadă și fosă septică, cu un țăruș care marchează locul ales pentru foraj"
+category: "planificare-foraj"
 ---
 
 Alegerea locului de foraj este una dintre deciziile care influențează cel mai mult costul final

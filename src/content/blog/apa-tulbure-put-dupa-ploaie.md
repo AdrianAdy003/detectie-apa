@@ -5,6 +5,7 @@ pubDate: 2026-10-15
 author: "Echipa Detecție Apă"
 image: "/blog/apa-tulbure-put-dupa-ploaie.webp"
 imageAlt: "Ploaie deasupra unui câmp cu o fântână, cu sediment infiltrându-se în apă, alături de un pahar cu apă tulbure"
+category: "calitatea-apei"
 ---
 
 Ai observat că, la câteva ore sau o zi după o ploaie mai consistentă, apa din puț iese tulbure, ușor gălbuie sau cu particule vizibile? Nu ești singurul — e una dintre cele mai frecvente probleme raportate de proprietarii de puțuri, mai ales toamna.

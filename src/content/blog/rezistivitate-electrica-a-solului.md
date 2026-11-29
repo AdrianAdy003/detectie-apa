@@ -5,6 +5,7 @@ pubDate: 2026-05-22
 author: "Echipa Detecție Apă"
 image: "/blog/rezistivitate-electrica-a-solului.svg"
 imageAlt: "Schemă a curentului electric prin straturi de sol cu rezistivitate diferită, evidențiind zona cu apă"
+category: "detectie"
 ---
 
 Metoda pe care o folosim se bazează pe un concept din fizică numit rezistivitate electrică.

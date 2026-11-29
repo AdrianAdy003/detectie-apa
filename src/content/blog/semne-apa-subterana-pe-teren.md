@@ -5,6 +5,7 @@ pubDate: 2026-04-14
 author: "Echipa Detecție Apă"
 image: "/blog/semne-apa-subterana-pe-teren.svg"
 imageAlt: "Semne naturale de apă subterană la suprafață, aliniate cu stratul acvifer din secțiunea de sol"
+category: "detectie"
 ---
 
 Înainte de a apela la o evaluare geoelectrică, mulți proprietari de teren observă deja unele

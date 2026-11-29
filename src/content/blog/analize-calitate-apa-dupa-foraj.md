@@ -5,6 +5,7 @@ pubDate: 2026-08-15
 author: "Echipa Detecție Apă"
 image: "/blog/analize-calitate-apa-dupa-foraj.webp"
 imageAlt: "Pahar cu apă de puț lângă eprubete și flacoane de laborator pentru analiza calității apei"
+category: "calitatea-apei"
 ---
 
 Găsirea apei subterane este doar primul pas. Înainte de a o folosi ca apă potabilă, e recomandat

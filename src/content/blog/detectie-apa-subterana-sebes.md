@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Sebeș"
 description: "Cum influențează apropierea de Munții Șureanu și conurile aluvionare ale râului Sebeș terenurile din zona orașului, din perspectiva apei subterane."
 pubDate: 2026-09-05
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Sebeșul stă chiar la ieșirea din munte a râului cu același nume — un curs de apă care izvorăște de sub vârful Cindrel, din Munții Șureanu, la peste 2.000 m altitudine, și coboară spre valea Mureșului pe o distanță de aproape 90 km. Acolo unde un râu de munte iese brusc pe teren mai plat, depune material — nisip, pietriș, bolovăniș — formând ceea ce geografii numesc un con aluvionar.

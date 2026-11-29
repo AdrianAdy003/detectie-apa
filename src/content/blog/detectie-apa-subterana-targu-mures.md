@@ -3,6 +3,7 @@ title: "Detecție apă subterană în Târgu Mureș"
 description: "De ce extinderea orașului Târgu Mureș peste fosta luncă a Mureșului schimbă situația apei subterane față de zonele mai vechi, mai înalte ale localității."
 pubDate: 2026-09-06
 author: "Echipa Detecție Apă"
+category: "localitati"
 ---
 
 Târgu Mureș s-a dezvoltat pe lunca largă a râului Mureș, una dintre cele mai extinse zone de câmpie din interiorul Transilvaniei. Pe măsură ce orașul și localitățile din jur s-au extins în ultimele decenii, multe cartiere și loturi noi au apărut chiar pe fostă luncă sau pe zone joase, umede în trecut — teren care se comportă diferit din punct de vedere hidrogeologic față de zonele mai vechi, situate pe terenuri ceva mai înalte.

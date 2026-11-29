@@ -5,6 +5,7 @@ pubDate: 2026-08-14
 author: "Echipa Detecție Apă"
 image: "/blog/cum-se-intretine-un-put-forat.webp"
 imageAlt: "Tehnician care verifică manometrul la capul unui puț forat, cu tubajul și filtrul vizibile în secțiune"
+category: "put-si-echipamente"
 ---
 
 Un puț forat corect executat poate funcționa ani buni, dar întreținerea periodică face diferența

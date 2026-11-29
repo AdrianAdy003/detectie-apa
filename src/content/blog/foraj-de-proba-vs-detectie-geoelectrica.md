@@ -5,6 +5,7 @@ pubDate: 2026-06-18
 author: "Echipa Detecție Apă"
 image: "/blog/foraj-de-proba-vs-detectie-geoelectrica.svg"
 imageAlt: "Comparație între foraj de probă cu găuri eșuate și detecție geoelectrică cu un singur punct precis"
+category: "detectie"
 ---
 
 Când vine vorba de găsirea apei subterane, există în principal două abordări: forajul de probă

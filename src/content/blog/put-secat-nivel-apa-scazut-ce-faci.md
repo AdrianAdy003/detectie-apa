@@ -5,6 +5,7 @@ pubDate: 2026-10-13
 author: "Echipa Detecție Apă"
 image: "/blog/put-secat-nivel-apa-scazut-ce-faci.webp"
 imageAlt: "Secțiune transversală printr-un puț cu nivelul apei scăzut și sol crăpat de secetă la suprafață"
+category: "put-si-echipamente"
 ---
 
 Ai observat că hidroforul pornește mai des, presiunea scade sau, pur și simplu, puțul nu mai dă deloc apă? Nu ești singurul — e un scenariu din ce în ce mai întâlnit în perioadele de secetă prelungită, și are, de obicei, o explicație clară.
