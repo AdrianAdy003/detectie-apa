@@ -111,6 +111,7 @@ export function blogPostingJsonLd(opts: {
   updatedDate?: Date;
   path: string;
   author: string;
+  image?: string;
 }) {
   const url = new URL(opts.path, SITE_URL).toString();
   return {
@@ -130,5 +131,6 @@ export function blogPostingJsonLd(opts: {
     },
     url,
     mainEntityOfPage: url,
+    ...(opts.image && { image: new URL(opts.image, SITE_URL).toString() }),
   };
 }

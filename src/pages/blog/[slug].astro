@@ -18,6 +18,11 @@ const { Content } = await render(post);
 
 const coverSize = post.data.image ? await publicImageSize(post.data.image) : null;
 
+// Facebook/WhatsApp nu afișează SVG ca previzualizare: pentru copertele SVG folosim varianta
+// JPG pre-randată (`<nume>-og.jpg`, generată din SVG și salvată lângă el în public/blog/).
+const ogImage = post.data.image?.endsWith('.svg') ? post.data.image.replace(/\.svg$/, '-og.jpg') : post.data.image;
+const ogSize = ogImage ? await publicImageSize(ogImage) : null;
+
 const path = `/blog/${post.id}/`;
 const jsonLd = [
   blogPostingJsonLd({
@@ -27,6 +32,7 @@ const jsonLd = [
     updatedDate: post.data.updatedDate,
     path,
     author: post.data.author,
+    image: ogImage,
   }),
   breadcrumbListJsonLd([
     { name: 'Acasă', path: '/' },
@@ -42,7 +48,9 @@ const jsonLd = [
   path={path}
   jsonLd={jsonLd}
   ogType="article"
-  image={post.data.image}
+  image={ogImage}
+  imageWidth={ogSize?.width}
+  imageHeight={ogSize?.height}
 >
   <article class="container prose">
     <header class="page-header">
