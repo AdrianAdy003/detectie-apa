@@ -5,9 +5,9 @@ import { WHATSAPP_URL, SERVICE_AREAS, MAX_DEPTH_METERS, SERVICE_PRICE_LEI, GOOGL
 import Testimonials from '../components/Testimonials.astro';
 import { getCollection } from 'astro:content';
 
-const title = 'Găsim apa subterană înainte să sapi';
+const title = 'Detecție apă subterană Cluj și Transilvania';
 const description =
-  'Localizăm sursele de apă subterană printr-o metodă geoelectrică non-invazivă, fără foraj de probă. Servicii profesioniste pentru fântâni și puțuri.';
+  'Detecție geoelectrică a apei subterane în Cluj, Alba, Mureș, Sibiu și Bistrița-Năsăud. Află unde să forezi și la ce adâncime, fără foraj de probă. 500 lei.';
 
 const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -38,7 +38,7 @@ const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
           </li>
           <li>Fără foraj de probă</li>
           <li>{RESPONSE_TIME_TEXT}</li>
-          <li>De la {SERVICE_PRICE_LEI} lei / detecție</li>
+          <li>{SERVICE_PRICE_LEI} lei, preț fix</li>
           <li>Până la {MAX_DEPTH_METERS} m adâncime</li>
           <li>{SERVICE_AREAS.join(', ')}</li>
         </ul>
