@@ -3,6 +3,8 @@ title: "Cost total al unui sistem de apă de la puț"
 description: "Din ce componente e format costul total al unui sistem funcțional de apă de la puț, dincolo de evaluare și foraj: pompă, hidrofor, instalație."
 pubDate: 2026-08-20
 author: "Echipa Detecție Apă"
+image: "/blog/cost-sistem-complet-alimentare-apa-put.webp"
+imageAlt: "Secțiune printr-un sistem complet de apă: puț forat cu pompă submersibilă, conductă îngropată, hidrofor, filtre și robinet în casă"
 ---
 
 Costul unui puț nu se oprește la foraj. Ca să ai efectiv apă curentă în casă, sunt mai multe

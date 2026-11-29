@@ -2,12 +2,21 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { breadcrumbListJsonLd } from '../../lib/jsonld';
+import { publicImageSize } from '../../lib/imageSize';
 
 const title = 'Blog';
 const description = 'Articole despre detecția apei subterane, foraj și evaluarea terenului.';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const coverSizes = new Map(
+  await Promise.all(
+    posts
+      .filter((post) => post.data.image)
+      .map(async (post) => [post.id, await publicImageSize(post.data.image!)] as const)
+  )
 );
 
 const jsonLd = breadcrumbListJsonLd([
@@ -32,8 +41,8 @@ const jsonLd = breadcrumbListJsonLd([
                 class="post-card-cover"
                 src={post.data.image}
                 alt=""
-                width="1792"
-                height="1024"
+                width={coverSizes.get(post.id)?.width}
+                height={coverSizes.get(post.id)?.height}
                 loading="lazy"
               />
             </a>

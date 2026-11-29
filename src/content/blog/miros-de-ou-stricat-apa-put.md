@@ -3,6 +3,8 @@ title: "De ce apa de puț miroase a ouă stricate"
 description: "Ce cauzează mirosul de hidrogen sulfurat la apa de puț, dacă e periculos și ce poți face în privința lui."
 pubDate: 2026-08-19
 author: "Echipa Detecție Apă"
+image: "/blog/miros-de-ou-stricat-apa-put.webp"
+imageAlt: "Pahar cu apă de puț din care se ridică un miros neplăcut, cu capul puțului în fundal"
 ---
 
 Este una dintre cele mai frecvente probleme raportate de proprietarii de puțuri: apa are un miros

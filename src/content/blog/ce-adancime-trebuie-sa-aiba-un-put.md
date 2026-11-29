@@ -3,6 +3,8 @@ title: "Ce adâncime trebuie să aibă un puț"
 description: "De ce nu există o adâncime standard pentru un puț de apă potabilă și cum se estimează adâncimea potrivită pentru un teren anume."
 pubDate: 2026-08-13
 author: "Echipa Detecție Apă"
+image: "/blog/ce-adancime-trebuie-sa-aiba-un-put.webp"
+imageAlt: "Secțiune prin straturile solului cu trei puțuri de adâncimi diferite, doar cel mai adânc ajungând în stratul acvifer"
 ---
 
 Una dintre întrebările pe care le primim des este simplă în aparență: "la ce adâncime găsesc

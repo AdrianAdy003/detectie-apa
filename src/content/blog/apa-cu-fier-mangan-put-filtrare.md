@@ -3,6 +3,8 @@ title: "Apă cu fier sau mangan de la puț"
 description: "De ce apa de la puț iese maronie sau lasă pete ruginii, ce rol au fierul și manganul dissolvate în apă, și ce soluții de filtrare chiar funcționează."
 pubDate: 2026-08-30
 author: "Echipa Detecție Apă"
+image: "/blog/apa-cu-fier-mangan-put-filtrare.webp"
+imageAlt: "Chiuvetă albă cu pete ruginii și apă roșiatică la robinet, lângă un filtru cu cartușul colorat de fier"
 ---
 
 Ai deschis robinetul și apa a ieșit maronie, cu un iz metalic, sau ai observat pete ruginii pe cadă și pe rufele albe? Nu ești singurul — e una dintre cele mai frecvente probleme la puțurile forate, și, din fericire, are o explicație clară și soluții testate.

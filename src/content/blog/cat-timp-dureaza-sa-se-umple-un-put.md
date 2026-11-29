@@ -3,6 +3,8 @@ title: "Cât timp durează să se umple un puț"
 description: "De ce apa dintr-un puț nou forat nu e clară imediat, cât durează procesul de denisipare și ce factori influențează acest timp."
 pubDate: 2026-08-31
 author: "Echipa Detecție Apă"
+image: "/blog/cat-timp-dureaza-sa-se-umple-un-put.webp"
+imageAlt: "Secțiune printr-un puț forat în care apa subterană pătrunde prin filtru și ridică nivelul din coloană"
 ---
 
 Forajul s-a terminat, dar apa care iese e tulbure, cu nisip, și te întrebi dacă ceva a mers prost. Vestea bună: în majoritatea cazurilor, e complet normal. Iată la ce să te aștepți.

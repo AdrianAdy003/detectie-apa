@@ -3,6 +3,8 @@ title: "Pompă submersibilă vs. pompă de suprafață"
 description: "Diferențele reale dintre pompa submersibilă și pompa de suprafață, și cum alegi varianta potrivită în funcție de adâncimea puțului tău."
 pubDate: 2026-09-01
 author: "Echipa Detecție Apă"
+image: "/blog/pompa-submersibila-vs-pompa-de-suprafata.webp"
+imageAlt: "Comparație în secțiune între o pompă submersibilă montată adânc într-un puț forat și o pompă de suprafață lângă o fântână"
 ---
 
 Odată ce puțul e gata, urmează o decizie care influențează direct costul, zgomotul și durata de viață a întregii instalații: ce tip de pompă alegi. Iată diferențele care chiar contează.

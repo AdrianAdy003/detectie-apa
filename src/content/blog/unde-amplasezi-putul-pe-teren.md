@@ -3,6 +3,8 @@ title: "Unde amplasezi puțul pe teren"
 description: "Ce distanțe și considerente practice contează la alegerea locului unui puț pe teren, dincolo de simpla prezență a apei subterane."
 pubDate: 2026-08-20
 author: "Echipa Detecție Apă"
+image: "/blog/unde-amplasezi-putul-pe-teren.webp"
+imageAlt: "Vedere de sus a unei gospodării cu casă, grădină și fosă septică înconjurată de zone de protecție, cu puțul amplasat corect în afara lor"
 ---
 
 Găsirea unui punct cu apă subterană este doar o parte a deciziei. Amplasarea efectivă a puțului pe

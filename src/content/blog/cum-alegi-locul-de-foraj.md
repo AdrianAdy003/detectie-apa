@@ -3,6 +3,8 @@ title: "Cum alegi locul de foraj pentru o fântână"
 description: "Câteva criterii practice care contează atunci când alegi unde să sapi o fântână sau un puț: teren, vecinătăți și evaluare prealabilă."
 pubDate: 2026-01-15
 author: "Echipa Detecție Apă"
+image: "/blog/cum-alegi-locul-de-foraj.webp"
+imageAlt: "Gospodărie cu livadă și fosă septică, cu un țăruș care marchează locul ales pentru foraj"
 ---
 
 Alegerea locului de foraj este una dintre deciziile care influențează cel mai mult costul final

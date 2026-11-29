@@ -3,6 +3,8 @@ title: "Cum se întreține un puț forat"
 description: "Verificări periodice, semne de avertizare și bune practici pentru menținerea unui puț forat funcțional pe termen lung."
 pubDate: 2026-08-14
 author: "Echipa Detecție Apă"
+image: "/blog/cum-se-intretine-un-put-forat.webp"
+imageAlt: "Tehnician care verifică manometrul la capul unui puț forat, cu tubajul și filtrul vizibile în secțiune"
 ---
 
 Un puț forat corect executat poate funcționa ani buni, dar întreținerea periodică face diferența

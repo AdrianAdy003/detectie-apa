@@ -3,6 +3,8 @@ title: "Cum verifici dacă un teren are apă"
 description: "Ce poți face, înainte de a cumpăra un teren, ca să afli dacă are potențial real de apă subterană — și de ce merită făcut înainte de achiziție, nu după."
 pubDate: 2026-08-20
 author: "Echipa Detecție Apă"
+image: "/blog/cum-verifici-daca-un-teren-are-apa-inainte-sa-cumperi.webp"
+imageAlt: "Tehnician care explică unui cuplu rezultatele măsurătorii geoelectrice pe un teren de vânzare, cu stratul de apă subterană vizibil în secțiune"
 ---
 
 Dacă iei în calcul cumpărarea unui teren pe care vrei să construiești o casă sau o gospodărie,
