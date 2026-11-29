@@ -1,0 +1,131 @@
+---
+import { parse } from 'yaml';
+import caseStudiesRaw from '../data/case-studies.yaml?raw';
+import { publicImageSize } from '../lib/imageSize';
+
+interface CaseStudy {
+  locality: string;
+  county: string;
+  photo: string;
+  photoAlt: string;
+  depth: number;
+  flow: string;
+  quote?: string;
+  author?: string;
+}
+
+const cases = (parse(caseStudiesRaw) as CaseStudy[] | null) ?? [];
+const sizes = await Promise.all(cases.map((c) => publicImageSize(c.photo)));
+---
+
+{cases.length > 0 && (
+  <section class="container">
+    <h2>Rezultate din teren</h2>
+    <p>Lucrări reale, cu rezultatul forajului făcut după detecție.</p>
+    <div class="case-list">
+      {cases.map((c, i) => (
+        <article class="card case-card">
+          <img
+            src={c.photo}
+            alt={c.photoAlt}
+            width={sizes[i].width}
+            height={sizes[i].height}
+            loading="lazy"
+          />
+          <div>
+            <h3>{c.locality}, {c.county}</h3>
+            <dl class="case-facts">
+              <div>
+                <dt>Foraj executat la</dt>
+                <dd>{c.depth} m</dd>
+              </div>
+              <div>
+                <dt>Debit obținut</dt>
+                <dd>{c.flow}</dd>
+              </div>
+            </dl>
+            <p>Forajul a fost făcut în punctul recomandat în urma detecției geoelectrice.</p>
+            {c.quote && (
+              <blockquote>
+                <p>„{c.quote}”</p>
+                {c.author && <footer>{c.author}</footer>}
+              </blockquote>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .case-list {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .case-card {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .case-card img {
+    width: 100%;
+    max-height: 26rem;
+    object-fit: cover;
+    object-position: center 60%;
+    height: auto;
+    border-radius: var(--radius);
+  }
+
+  .case-card h3 {
+    margin-top: 0;
+  }
+
+  .case-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    margin: 0 0 1rem;
+  }
+
+  .case-facts dt {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+
+  .case-facts dd {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary-dark);
+  }
+
+  .case-card blockquote {
+    margin: 1rem 0 0;
+    padding-left: 1rem;
+    border-left: 3px solid var(--color-primary);
+  }
+
+  .case-card blockquote p {
+    margin: 0;
+    font-style: italic;
+  }
+
+  .case-card blockquote footer {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 760px) {
+    .case-card {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    }
+
+    .case-card img {
+      max-height: 22rem;
+    }
+  }
+</style>

@@ -1,0 +1,13 @@
+# Studii de caz REALE: lucrări la care știm rezultatul forajului făcut după detecție.
+# Nu adăuga cazuri inventate sau rezultate estimate prezentate ca reale.
+# Câmpuri: locality, county, photo (din public/), photoAlt, depth (m, la care s-a forat),
+# flow (debit obținut, text), quote (opțional, citat exact din recenzia clientului), author (opțional).
+
+- locality: "Clopotiva"
+  county: "județul Hunedoara"
+  photo: "/lucrari/clopotiva-harta-rezistivitate.webp"
+  photoAlt: "Harta de rezistivitate electrică pe ecranul aparatului, în timpul măsurătorii din teren de la Clopotiva"
+  depth: 42
+  flow: "3.600 litri/oră"
+  quote: "Exact asa cum mi ați spus asa a fost."
+  author: "Claudia T., recenzie Google"
