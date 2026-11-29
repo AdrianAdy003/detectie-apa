@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { localBusinessJsonLd } from '../lib/jsonld';
-import { WHATSAPP_URL, SERVICE_AREAS, MAX_DEPTH_METERS, SERVICE_PRICE_LEI, GOOGLE_BUSINESS_PROFILE_URL, RESPONSE_TIME_TEXT } from '../config';
+import { WHATSAPP_URL, SERVICE_AREAS, MAX_DEPTH_METERS, SERVICE_PRICE_LEI, GOOGLE_BUSINESS_PROFILE_URL, RESPONSE_TIME_TEXT, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../config';
 import Testimonials from '../components/Testimonials.astro';
 import { getCollection } from 'astro:content';
 
@@ -33,7 +33,7 @@ const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
         <ul class="hero-trust-bar">
           <li>
             <a href={GOOGLE_BUSINESS_PROFILE_URL} target="_blank" rel="noopener noreferrer" class="trust-bar-rating">
-              <span class="trust-bar-stars">★★★★★</span> 5,0 pe Google
+              <span class="trust-bar-stars">★★★★★</span> {GOOGLE_RATING} pe Google · {GOOGLE_REVIEW_COUNT} recenzii
             </a>
           </li>
           <li>Fără foraj de probă</li>

@@ -1,10 +1,12 @@
 ---
 import { parse } from 'yaml';
 import testimonialsRaw from '../data/testimonials.yaml?raw';
+import { GOOGLE_BUSINESS_PROFILE_URL, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../config';
 
 interface Testimonial {
   name: string;
-  location: string;
+  location?: string;
+  source?: string;
   rating: number;
   text: string;
 }
@@ -22,10 +24,15 @@ const testimonials = (parse(testimonialsRaw) as Testimonial[] | null) ?? [];
             {'★'.repeat(t.rating)}{'☆'.repeat(Math.max(0, 5 - t.rating))}
           </p>
           <p class="testimonial-text">"{t.text}"</p>
-          <p class="testimonial-author">{t.name} · {t.location}</p>
+          <p class="testimonial-author">{[t.name, t.location, t.source].filter(Boolean).join(' · ')}</p>
         </div>
       ))}
     </div>
+    <p class="testimonial-more">
+      <a href={GOOGLE_BUSINESS_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+        Vezi toate recenziile pe Google ({GOOGLE_RATING} din 5, {GOOGLE_REVIEW_COUNT} recenzii)
+      </a>
+    </p>
   </section>
 )}
 
@@ -38,6 +45,10 @@ const testimonials = (parse(testimonialsRaw) as Testimonial[] | null) ?? [];
 
   .testimonial-text {
     color: var(--color-text);
+  }
+
+  .testimonial-more {
+    margin-top: 1rem;
   }
 
   .testimonial-author {

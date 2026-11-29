@@ -8,3 +8,13 @@
 #   location: "Cluj-Napoca"
 #   rating: 5
 #   text: "Textul recenziei, exact așa cum a fost primit de la client."
+
+- name: "Rodica J."
+  source: "Recenzie Google"
+  rating: 5
+  text: "Servicii de nota 10! Am săpat fântâna la 12m exact pe punctul marcat în urma detectării și am dat de o vena de apa foarte bună. Recomand!"
+
+- name: "Claudia T."
+  source: "Recenzie Google"
+  rating: 5
+  text: "Mulțumesc pentru detecția făcută cu mare precizie, super profesional făcută. Exact asa cum mi ați spus asa a fost.Recomand sa aveți încredere. O sa va recomand. Mult succes va doresc in ceea ce faceți!"
