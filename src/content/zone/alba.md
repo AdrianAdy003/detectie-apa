@@ -1,9 +1,8 @@
 ---
-title: "Detecție apă subterană în Alba"
-description: "Ce trebuie să știi despre evaluarea geoelectrică a unui teren din Alba, de la zona deluroasă din nord până la Valea Mureșului, și cât costă un foraj de puț."
-pubDate: 2026-07-20
-author: "Echipa Detecție Apă"
+title: "Detecție apă subterană în județul Alba"
+description: "Detecție geoelectrică a apei subterane în județul Alba, de la Apuseni la Valea Mureșului: punctul de foraj și adâncimea estimată. 500 lei, preț fix."
 ---
+
 
 Județul Alba are o geografie neobișnuit de variată pentru suprafața lui: de la zona muntoasă din
 nord, la limita Munților Apuseni, până la terenurile joase și agricole din lungul Văii Mureșului,
@@ -38,12 +37,6 @@ adâncimea estimată. Lucrăm în mod curent în [Alba și județele învecinate
 - **Terenuri de deal**, unde un prim foraj a eșuat și se caută un punct alternativ pe aceeași
   proprietate.
 
-## Cost
-
-Costul standard rămâne cel valabil pentru toate zonele deservite, detaliat în
-[Termeni și condiții](/termeni-si-conditii/). Costul final se confirmă la programare, în funcție
-de locația exactă din județ.
-
 ## Cât costă un foraj de puț în Alba
 
 Ca reper, un foraj de puț în Alba costă orientativ 150-260 lei/ml, în funcție de diametru, plus
@@ -51,9 +44,3 @@ componentele suplimentare (denisipare, transport, tubulatură) — detaliate în
 [prețul unui foraj de puț de apă](/blog/pret-foraj-put-apa/). Recomandarea noastră, indiferent de
 firma de foraj aleasă, e să verifici întâi [ce trebuie să conțină oferta](/blog/cum-alegi-firma-de-foraj/)
 înainte de semnare.
-
-## Programează o detecție
-
-Dacă ai un teren în Alba și iei în calcul un foraj, vezi detalii despre
-[serviciul nostru de detecție a apei subterane](/servicii/) sau [contactează-ne](/contact/)
-pentru o evaluare, înainte de a angaja costurile forajului propriu-zis.

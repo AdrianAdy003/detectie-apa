@@ -25,7 +25,7 @@ Facem evaluări geoelectrice non-invazive pentru terenuri din Târgu Mureș și 
 2. Măsurători la fața locului, cu echipament ce acoperă evaluări până la aproximativ 300 m adâncime.
 3. Raport cu punctul recomandat, adâncimea estimată și observațiile din teren.
 
-Vezi și articolul despre [detecția apei subterane în județul Mureș](/blog/detectie-apa-subterana-mures/).
+Vezi și pagina despre [detecția apei subterane în județul Mureș](/zone/mures/).
 
 ## Cost și programare
 

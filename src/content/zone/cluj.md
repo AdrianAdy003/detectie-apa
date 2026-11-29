@@ -1,12 +1,11 @@
 ---
-title: "Detecție apă subterană în Cluj"
-description: "Ce presupune o evaluare geoelectrică pentru un teren din Cluj, înainte de a decide un foraj de fântână sau puț, și cât costă un foraj de puț în zonă."
-pubDate: 2026-07-08
-author: "Echipa Detecție Apă"
+title: "Detecție apă subterană în județul Cluj"
+description: "Detecție geoelectrică a apei subterane în județul Cluj: punctul recomandat pentru foraj și adâncimea estimată, fără foraj de probă. 500 lei, preț fix."
 ---
 
+
 Județul Cluj are o geologie variată — de la zonele de deal din jurul municipiului Cluj-Napoca,
-până la zonele mai plate din vestul județului. Această variație face ca adâncimea și
+până la zonele mai joase din Câmpia Transilvaniei, în estul județului, și până la relieful muntos al Apusenilor, în vest. Această variație face ca adâncimea și
 disponibilitatea apei subterane să difere destul de mult de la un teren la altul, chiar și în
 localități apropiate.
 
@@ -39,12 +38,6 @@ Detalii complete despre proces găsești pe pagina [Cum funcționează](/cum-fun
   aceluiași teren, poate identifica o zonă cu potențial mai bun.
 - **Terenuri agricole extinse** — unde se evaluează mai multe puncte posibile, pentru irigații
   sau exploatare.
-
-## Cost și disponibilitate
-
-Costul standard al unei evaluări este de 500 lei, detaliat pe pagina de
-[Termeni și condiții](/termeni-si-conditii/). Pentru localități din afara zonelor menționate mai
-sus, disponibilitatea se confirmă individual, la contactare.
 
 ## Cât costă un foraj de puț în Cluj
 

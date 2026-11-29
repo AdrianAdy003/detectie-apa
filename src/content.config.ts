@@ -15,4 +15,13 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { blog };
+// Pagini de zonă (/zone/<slug>/): conținut local pe județ, randat de src/pages/zone/[slug].astro.
+const zone = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/zone' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+  }),
+});
+
+export const collections = { blog, zone };

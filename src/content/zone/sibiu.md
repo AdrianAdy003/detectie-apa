@@ -1,9 +1,8 @@
 ---
-title: "Detecție apă subterană în Sibiu"
-description: "Cum diferă evaluarea geoelectrică între Depresiunea Sibiului și Mărginimea Sibiului, la poalele Cindrelului, și cât costă un foraj de puț în Sibiu."
-pubDate: 2026-08-05
-author: "Echipa Detecție Apă"
+title: "Detecție apă subterană în județul Sibiu"
+description: "Detecție geoelectrică a apei subterane în județul Sibiu, din Depresiunea Sibiului până în Mărginime: punctul de foraj și adâncimea estimată. 500 lei."
 ---
+
 
 Județul Sibiu are una dintre cele mai contrastante geografii din zona pe care o deservim: de la
 Depresiunea Sibiului, relativ plată și așezată între dealuri, până la zona premontană a
@@ -38,11 +37,6 @@ geoelectrice non-invazive, fără foraj de probă. Sibiu este parte din
   apropiere.
 - **Pensiuni și gospodării agroturistice** din zona premontană, unde debitul constant de apă
   contează la fel de mult ca prezența ei.
-
-## Cost
-
-Costul standard al unei evaluări e detaliat în [Termeni și condiții](/termeni-si-conditii/) și se
-aplică și pentru terenurile din Sibiu.
 
 ## Cât costă un foraj de puț în Sibiu
 

@@ -5,12 +5,12 @@ import {
   PHONE_DISPLAY,
   PHONE_E164,
   CONTACT_EMAIL,
-  SERVICE_AREAS,
   LEGAL_ENTITY_NAME,
   COMPANY_CUI,
   OPENING_HOURS_DISPLAY,
   RESPONSE_TIME_TEXT,
 } from '../config';
+import { ZONES } from '../data/zones';
 
 const year = new Date().getFullYear();
 ---
@@ -19,7 +19,15 @@ const year = new Date().getFullYear();
   <div class="container footer-inner">
     <div>
       <p class="footer-brand">{SITE_NAME}</p>
-      <p>Zone deservite: {SERVICE_AREAS.join(', ')}</p>
+      <p>
+        Zone deservite:{' '}
+        {ZONES.map((zone, i) => (
+          <>
+            {i > 0 && ', '}
+            <a href={`/zone/${zone.slug}/`}>{zone.name}</a>
+          </>
+        ))}
+      </p>
     </div>
 
     <div>

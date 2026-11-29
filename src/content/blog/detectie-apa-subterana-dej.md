@@ -25,7 +25,7 @@ Oferim evaluări geoelectrice non-invazive pentru terenuri din Dej și din într
 2. Vizită la fața locului și măsurători cu echipament ce permite evaluări până la aproximativ 300 m adâncime.
 3. Raport cu punctul recomandat, adâncimea estimată și observațiile relevante despre poziția terenului față de zonele de luncă.
 
-Vezi și articolul general despre [detecția apei subterane în județul Cluj](/blog/detectie-apa-subterana-cluj/).
+Vezi și pagina despre [detecția apei subterane în județul Cluj](/zone/cluj/).
 
 ## Cost și disponibilitate
 

@@ -91,6 +91,22 @@ export function serviceJsonLd() {
   };
 }
 
+export function zoneServiceJsonLd(opts: { county: string; path: string }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    serviceType: 'Detecție geoelectrică a apei subterane',
+    url: new URL(opts.path, SITE_URL).toString(),
+    provider: { '@id': `${SITE_URL}/#business` },
+    areaServed: { '@type': 'AdministrativeArea', name: opts.county },
+    offers: {
+      '@type': 'Offer',
+      priceCurrency: 'RON',
+      price: SERVICE_PRICE_LEI,
+    },
+  };
+}
+
 export function breadcrumbListJsonLd(items: { name: string; path: string }[]) {
   return {
     '@context': 'https://schema.org',

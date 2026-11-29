@@ -1,9 +1,8 @@
 ---
 title: "Detecție apă subterană în Bistrița-Năsăud"
-description: "Ce presupune o evaluare geoelectrică pe terenurile deluroase și împădurite din județul Bistrița-Năsăud, de-a lungul văii Someșului Mare."
-pubDate: 2026-08-12
-author: "Echipa Detecție Apă"
+description: "Detecție geoelectrică a apei subterane în județul Bistrița-Năsăud, pe valea Someșului și în zonele de deal: punctul de foraj și adâncimea estimată."
 ---
+
 
 Bistrița-Năsăud este unul dintre cele mai deluroase și împădurite județe din zona pe care o
 deservim, cu terenuri care urcă treptat spre Munții Călimani și Bârgău în est. Localitățile sunt
@@ -37,8 +36,3 @@ non-invazive, fără foraj de probă, cu un raport clar la final. Bistrița-Năs
   de foraj în apropiere.
 - **A doua evaluare** pe un teren unde un prim foraj, făcut fără nicio măsurătoare prealabilă, nu
   a găsit apă la adâncimea așteptată.
-
-## Cost
-
-Costul standard al unei evaluări, valabil și pentru Bistrița-Năsăud, e detaliat pe pagina de
-[Termeni și condiții](/termeni-si-conditii/).

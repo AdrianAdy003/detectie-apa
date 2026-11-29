@@ -25,7 +25,7 @@ Facem evaluări geoelectrice non-invazive pentru terenuri din Turda, [din tot ju
 2. Măsurători la fața locului, cu echipament ce acoperă evaluări până la aproximativ 300 m adâncime.
 3. Raport cu punctul recomandat, adâncimea estimată și observațiile din teren, inclusiv orice indiciu de neomogenitate a solului.
 
-Pentru context general despre județ, vezi și articolul despre [detecția apei subterane în Cluj](/blog/detectie-apa-subterana-cluj/).
+Pentru context general despre județ, vezi și pagina despre [detecția apei subterane în Cluj](/zone/cluj/).
 
 ## Cât costă un foraj de puț în Turda
 

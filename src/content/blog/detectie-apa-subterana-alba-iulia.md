@@ -25,7 +25,7 @@ Facem evaluări geoelectrice non-invazive pentru terenuri din Alba Iulia și din
 2. Măsurători la fața locului, cu echipament ce acoperă evaluări până la aproximativ 300 m adâncime.
 3. Raport cu punctul recomandat, adâncimea estimată și observațiile din teren.
 
-Vezi și articolul despre [detecția apei subterane în județul Alba](/blog/detectie-apa-subterana-alba/).
+Vezi și pagina despre [detecția apei subterane în județul Alba](/zone/alba/).
 
 ## Cost și programare
 

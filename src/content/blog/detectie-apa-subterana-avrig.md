@@ -25,7 +25,7 @@ Oferim evaluări geoelectrice non-invazive pentru terenuri din Avrig și din [to
 2. Vizită la fața locului și măsurători cu echipament ce permite evaluări până la aproximativ 300 m adâncime.
 3. Raport cu punctul recomandat, adâncimea estimată și observațiile din teren.
 
-Vezi și articolul despre [detecția apei subterane în județul Sibiu](/blog/detectie-apa-subterana-sibiu/).
+Vezi și pagina despre [detecția apei subterane în județul Sibiu](/zone/sibiu/).
 
 ## Cost și disponibilitate
 

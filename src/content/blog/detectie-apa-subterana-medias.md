@@ -25,7 +25,7 @@ Facem evaluări geoelectrice non-invazive pentru terenuri din Mediaș și din [t
 2. Măsurători la fața locului, cu echipament ce acoperă evaluări până la aproximativ 300 m adâncime.
 3. Raport cu punctul recomandat, adâncimea estimată și observațiile din teren.
 
-Vezi și articolul despre [detecția apei subterane în județul Sibiu](/blog/detectie-apa-subterana-sibiu/).
+Vezi și pagina despre [detecția apei subterane în județul Sibiu](/zone/sibiu/).
 
 ## Cost și programare
 

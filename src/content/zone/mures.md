@@ -1,9 +1,8 @@
 ---
-title: "Detecție apă subterană în Mureș"
-description: "Particularitățile evaluării geoelectrice pe terenuri din județul Mureș, inclusiv o atenționare specifică pentru zonele cu depozite de sare."
-pubDate: 2026-07-28
-author: "Echipa Detecție Apă"
+title: "Detecție apă subterană în județul Mureș"
+description: "Detecție geoelectrică a apei subterane în județul Mureș, inclusiv în zonele cu sare: punctul de foraj și adâncimea estimată. 500 lei, preț fix."
 ---
+
 
 Județul Mureș, așezat pe Podișul Transilvaniei, are un relief predominant deluros, cu terenuri
 agricole întinse de-a lungul Târnavei Mici și Târnavei Mari. Este, în general, o zonă favorabilă
@@ -12,7 +11,7 @@ cunoști înainte de a programa o evaluare.
 
 ## Atenție la zonele cu depozite de sare
 
-În anumite zone ale județului (de exemplu în jurul Praidului, Sovatei sau Corundului), subsolul
+În anumite zone ale județului (de exemplu în zona Sovatei, aproape de limita cu județul Harghita, unde se află și salina de la Praid), subsolul
 conține depozite de sare. Sarea, la fel ca apa, reduce semnificativ rezistivitatea electrică a
 solului — ceea ce înseamnă că o zonă cu rezistivitate scăzută poate indica fie apă, fie prezența
 sării, fie o combinație a celor două.
@@ -26,7 +25,7 @@ corect rezultatele.
 
 În afara acestor zone specifice, terenurile din Mureș au, de regulă, un comportament geoelectric
 similar cu restul Podișului Transilvaniei: straturi relativ uniforme, cu potențial rezonabil de
-apă subterană la adâncimi moderate, deși varia de la un teren la altul.
+apă subterană la adâncimi moderate, deși adâncimea variază de la un teren la altul.
 
 ## Ce oferim
 
@@ -42,8 +41,3 @@ adâncimea estimată. Mureș face parte din [zonele deservite curent](/zone-acop
   publică de apă.
 - **Terenuri din apropierea zonelor cu sare**, unde o a doua opinie geoelectrică poate confirma
   sau infirma un rezultat neclar obținut anterior.
-
-## Cost
-
-Costul standard e valabil și pentru Mureș, detaliat pe pagina de
-[Termeni și condiții](/termeni-si-conditii/).
