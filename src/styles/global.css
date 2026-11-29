@@ -222,6 +222,13 @@ a.card h3 {
   color: var(--color-accent);
 }
 
+/* Pe telefon: câte un avantaj pe rând, ca lista să fie aliniată. */
+@media (max-width: 699px) {
+  .hero-trust-bar {
+    flex-direction: column;
+  }
+}
+
 .trust-bar-rating {
   color: inherit;
   text-decoration: none;

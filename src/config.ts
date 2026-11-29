@@ -37,9 +37,8 @@ export const COMPANY_ADDRESS_COUNTRY = 'RO';
 // Link către Profilul Google Business (folosit și pentru a cere recenzii clienților).
 export const GOOGLE_BUSINESS_URL = 'https://g.page/r/Cf7mR1sR-H5LEBM/review';
 
-// Ratingul și numărul de recenzii de pe Google — se actualizează MANUAL când apar recenzii noi.
+// Ratingul de pe Google — se actualizează MANUAL dacă se schimbă.
 export const GOOGLE_RATING = '5,0';
-export const GOOGLE_REVIEW_COUNT = 3;
 
 // Link către pagina de profil/rating Google Business (afișat pe badge-ul de rating).
 export const GOOGLE_BUSINESS_PROFILE_URL = 'https://share.google/13FHH7vynMFg9xiFj';
