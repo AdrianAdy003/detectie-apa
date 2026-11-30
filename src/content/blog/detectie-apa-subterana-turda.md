@@ -39,4 +39,4 @@ semnare.
 
 ## Cost și programare
 
-Costul standard al unei evaluări este de 500 lei, detaliat pe pagina de [Termeni și condiții](/termeni-si-conditii/). Programarea se face direct, telefonic sau prin WhatsApp.
+Evaluarea costă 500 lei, preț fix, și include două scanări pe teren și raportul, de regulă în aceeași zi ([vezi ce include prețul](/pret/)). Programarea se face direct, telefonic sau prin WhatsApp.

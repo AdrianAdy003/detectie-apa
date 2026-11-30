@@ -39,7 +39,7 @@ const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
           </li>
           <li>Fără foraj de probă</li>
           <li>{RESPONSE_TIME_TEXT}</li>
-          <li>{SERVICE_PRICE_LEI} lei, preț fix</li>
+          <li><a href="/pret/">{SERVICE_PRICE_LEI} lei, preț fix</a></li>
           <li>Până la {MAX_DEPTH_METERS} m adâncime</li>
           <li>{SERVICE_AREAS.join(', ')}</li>
         </ul>

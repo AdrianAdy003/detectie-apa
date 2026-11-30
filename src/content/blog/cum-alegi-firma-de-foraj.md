@@ -68,7 +68,7 @@ Nu executăm foraje — oferim evaluarea geoelectrică prealabilă, care îți d
 negociere și decizie. Câteva avantaje concrete:
 
 - **Fără foraj de probă** — măsurătoarea nu presupune nicio intervenție asupra terenului.
-- **Cost fix, indiferent de rezultat** — 500 lei acoperă deplasarea, măsurătoarea și raportul.
+- **Cost fix, indiferent de rezultat** — 500 lei acoperă deplasarea, două scanări pe teren și raportul ([detalii despre preț](/pret/)).
 - **Acoperire până la 300 m adâncime**, cu echipament dedicat pentru evaluări de rezistivitate.
 - **Raport clar**, cu punctul recomandat, adâncimea estimată și observațiile din teren — informație
   pe care o poți compara direct cu oferta firmei de foraj.

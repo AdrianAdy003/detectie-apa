@@ -55,4 +55,4 @@ estimată.
 
 Cele două metode nu se exclud — evaluarea geoelectrică este, în esență, un pas care reduce
 incertitudinea înainte de foraj, nu un înlocuitor al acestuia. Dacă vrei să afli mai multe despre
-cost, avem un articol dedicat: [cât costă detecția apei subterane](/blog/cat-costa-detectia-apei-subterane/).
+cost, avem o pagină dedicată: [cât costă detecția apei subterane](/pret/).

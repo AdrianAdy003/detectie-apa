@@ -30,6 +30,13 @@ export const MAX_DEPTH_METERS = 300;
 
 // Costul standard al unei evaluări (lei).
 export const SERVICE_PRICE_LEI = 500;
+// Ce include tariful: două scanări pe același teren, pentru a alege punctul optim.
+export const SCANS_INCLUDED = 2;
+// Taxa de transport peste raza inclusă (km față de Cluj-Napoca).
+export const TRANSPORT_FREE_RADIUS_KM = 100;
+export const TRANSPORT_FEE_LEI = 150;
+export const FIELD_DURATION_TEXT = 'aproximativ o oră și jumătate';
+export const REPORT_DELIVERY_TEXT = 'de regulă în aceeași zi, în format PDF';
 
 export const COMPANY_ADDRESS_LOCALITY = 'Cluj-Napoca';
 export const COMPANY_ADDRESS_COUNTRY = 'RO';

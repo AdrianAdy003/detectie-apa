@@ -77,6 +77,6 @@ Facem evaluări geoelectrice non-invazive, care identifică un punct cu șanse r
 terenul tău, înainte ca aceste costuri de foraj să fie angajate. Câteva avantaje concrete:
 
 - **Fără foraj de probă** — măsurătoarea nu presupune nicio intervenție asupra terenului.
-- **Cost fix, indiferent de rezultat** — 500 lei acoperă deplasarea, măsurătoarea și raportul.
+- **Cost fix, indiferent de rezultat** — 500 lei acoperă deplasarea, două scanări pe teren și raportul ([detalii despre preț](/pret/)).
 - **Acoperire până la 300 m adâncime**, cu echipament dedicat pentru evaluări de rezistivitate.
 - **Raport clar**, cu punctul recomandat, adâncimea estimată și observațiile din teren.

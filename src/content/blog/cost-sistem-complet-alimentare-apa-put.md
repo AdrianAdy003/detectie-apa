@@ -14,7 +14,7 @@ componente de bugetat — și e util să le cunoști din timp, ca să nu fii lua
 ## 1. Evaluarea geoelectrică
 
 Primul cost, opțional dar recomandat, este evaluarea prealabilă a terenului — la noi, costul
-standard este de 500 lei, detaliat în [Termeni și condiții](/termeni-si-conditii/). Reduce riscul
+standard este de 500 lei, detaliat pe pagina de [preț](/pret/). Reduce riscul
 ca celelalte costuri de mai jos să fie cheltuite pe un foraj fără rezultat.
 
 ## 2. Forajul propriu-zis

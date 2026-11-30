@@ -9,3 +9,7 @@
 /blog/detectie-apa-subterana-mures /zone/mures/ 301
 /blog/detectie-apa-subterana-sibiu /zone/sibiu/ 301
 /blog/detectie-apa-subterana-bistrita-nasaud /zone/bistrita-nasaud/ 301
+
+# Articolul despre costul detecției a fost înlocuit de pagina de preț.
+/blog/cat-costa-detectia-apei-subterane/ /pret/ 301
+/blog/cat-costa-detectia-apei-subterane /pret/ 301

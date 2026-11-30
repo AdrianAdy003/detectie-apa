@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogCta from '../components/BlogCta.astro';
+import { serviceJsonLd, breadcrumbListJsonLd } from '../lib/jsonld';
+import { publicImageSize } from '../lib/imageSize';
+import {
+  SERVICE_PRICE_LEI,
+  SCANS_INCLUDED,
+  TRANSPORT_FREE_RADIUS_KM,
+  TRANSPORT_FEE_LEI,
+  FIELD_DURATION_TEXT,
+  REPORT_DELIVERY_TEXT,
+  MAX_DEPTH_METERS,
+  SITE_URL,
+} from '../config';
+
+const title = `Preț detecție apă subterană: ce primești pentru ${SERVICE_PRICE_LEI} lei`;
+const description = `Detecția apei subterane costă ${SERVICE_PRICE_LEI} lei, preț fix: deplasare, două scanări geoelectrice pe teren și raport PDF în aceeași zi. Peste ${TRANSPORT_FREE_RADIUS_KM} km de Cluj-Napoca, +${TRANSPORT_FEE_LEI} lei transport.`;
+
+const ogImage = '/blog/cat-costa-detectia-apei-subterane-og.jpg';
+const ogSize = await publicImageSize(ogImage);
+
+const jsonLd = [
+  { ...serviceJsonLd(), url: `${SITE_URL}/pret/` },
+  breadcrumbListJsonLd([
+    { name: 'Acasă', path: '/' },
+    { name: 'Preț', path: '/pret/' },
+  ]),
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path="/pret/"
+  jsonLd={jsonLd}
+  image={ogImage}
+  imageWidth={ogSize.width}
+  imageHeight={ogSize.height}
+>
+  <section class="page-header container">
+    <h1>Preț detecție apă subterană</h1>
+    <p>
+      Un singur tarif, comunicat de la început: <strong>{SERVICE_PRICE_LEI} lei, preț fix</strong>.
+      Mai jos găsești exact ce primești, când se adaugă transport și ce nu poate garanta nicio
+      evaluare, ca să știi la ce să te aștepți înainte să ne suni.
+    </p>
+  </section>
+
+  <section class="container price-summary">
+    <div class="card price-card" data-cta="pret-sus">
+      <p class="price-amount"><strong>{SERVICE_PRICE_LEI} lei</strong> preț fix</p>
+      <ul>
+        <li>deplasarea pe teren (până la {TRANSPORT_FREE_RADIUS_KM} km de Cluj-Napoca)</li>
+        <li><strong>{SCANS_INCLUDED} scanări geoelectrice</strong> pe același teren</li>
+        <li>{FIELD_DURATION_TEXT} de lucru în teren</li>
+        <li>raport cu punctul recomandat și adâncimea estimată, {REPORT_DELIVERY_TEXT}</li>
+      </ul>
+      <p class="price-note">
+        Peste {TRANSPORT_FREE_RADIUS_KM} km de Cluj-Napoca: +{TRANSPORT_FEE_LEI} lei transport.
+      </p>
+      <a class="btn btn-primary" href="/contact/">Solicită o evaluare</a>
+    </div>
+  </section>
+
+  <article class="container prose">
+    <h2>Ce include tariful de {SERVICE_PRICE_LEI} lei</h2>
+    <p>
+      Facem <strong>{SCANS_INCLUDED} scanări geoelectrice pe același teren</strong>, în direcții sau
+      zone diferite. O singură scanare arată cum variază rezistivitatea solului pe o linie; a doua
+      confirmă sau corectează ce a arătat prima și ne permite să alegem, dintre zonele favorabile,
+      punctul optim pentru foraj. Recomandarea finală se bazează pe ambele măsurători, nu pe una
+      singură.
+    </p>
+    <p>
+      Prețul acoperă deplasarea, timpul petrecut pe teren, interpretarea datelor și raportul. Nu
+      există costuri ascunse și nu diferă în funcție de rezultat. Dacă ai un teren foarte mare sau
+      o situație deosebită, discutăm înainte de programare.
+    </p>
+
+    <h2>Transport: când se adaugă {TRANSPORT_FEE_LEI} lei</h2>
+    <p>
+      Deplasarea este inclusă pe o rază de {TRANSPORT_FREE_RADIUS_KM} km față de Cluj-Napoca. Pentru
+      terenuri aflate mai departe se adaugă o taxă fixă de transport de {TRANSPORT_FEE_LEI} lei,
+      deci totalul devine {SERVICE_PRICE_LEI + TRANSPORT_FEE_LEI} lei.
+    </p>
+    <ul>
+      <li>
+        <strong>Fără taxă de transport</strong>, de exemplu: Turda, Câmpia Turzii, Dej, Gherla,
+        Huedin, Florești.
+      </li>
+      <li>
+        <strong>Cu taxă de transport</strong>, de exemplu: Sibiu, Mediaș, Sighișoara, Avrig.
+      </li>
+      <li>
+        Pentru localitățile aflate aproape de limită (de exemplu Alba Iulia, Târgu Mureș sau
+        Bistrița), îți confirmăm costul exact la telefon, înainte de programare.
+      </li>
+    </ul>
+    <p>Vezi și <a href="/zone-acoperite/">toate zonele în care lucrăm</a>.</p>
+
+    <h2>Cât durează și când primești raportul</h2>
+    <p>
+      Lucrul pe teren durează {FIELD_DURATION_TEXT}, pentru cele {SCANS_INCLUDED} scanări. Raportul
+      îl primești {REPORT_DELIVERY_TEXT}. Conține secțiunea geologică color, punctul recomandat
+      pentru foraj, adâncimea estimată (până la ~{MAX_DEPTH_METERS} m) și observațiile din teren.
+      Poți vedea înainte <a href="/exemplu-raport-detectie-apa.pdf" target="_blank" rel="noopener noreferrer">un exemplu real de raport</a> (anonimizat).
+    </p>
+
+    <h2>Ce se întâmplă dacă măsurătorile nu indică un punct potrivit</h2>
+    <p>
+      Cei {SERVICE_PRICE_LEI} lei se plătesc și în acest caz. Deplasarea, măsurătorile și
+      interpretarea s-au făcut la fel ca la orice altă evaluare, iar rezultatul îți este util: îți
+      spune să nu plătești un foraj de câteva mii de lei într-un loc unde datele nu arată condiții
+      favorabile. Îți spunem asta direct, nu îți recomandăm un punct doar ca să avem un rezultat.
+    </p>
+
+    <h2>Ce nu poate garanta raportul</h2>
+    <p>
+      Metoda geoelectrică este una indirectă: măsoară cum conduce solul curentul electric și, de
+      aici, estimează unde și la ce adâncime e probabil să existe un strat cu apă. Raportul
+      <strong>nu poate garanta debitul exact și nici calitatea apei</strong>. Debitul se confirmă
+      după foraj, prin pompare de probă, iar calitatea, prin
+      <a href="/blog/analize-calitate-apa-dupa-foraj/">analize de laborator</a>. Explicăm pe larg
+      în <a href="/blog/ce-poate-si-ce-nu-poate-arata-o-evaluare-geoelectrica/">ce poate și ce nu poate arăta o evaluare geoelectrică</a>.
+    </p>
+
+    <h2>{SERVICE_PRICE_LEI} lei comparat cu prețul unui foraj</h2>
+    <p>
+      Un foraj complet pentru uz casnic costă, de regulă, câteva mii de lei, în funcție de:
+    </p>
+    <ul>
+      <li><strong>adâncimea la care se află apa</strong>: cu cât forajul e mai adânc, cu atât costă mai mult;</li>
+      <li><strong>tipul de sol</strong>: straturile dure sau stâncoase prelungesc și scumpesc lucrarea;</li>
+      <li><strong>accesul pe teren</strong> pentru utilaje;</li>
+      <li><strong>diametrul și tipul tubajului</strong>, în funcție de scopul puțului.</li>
+    </ul>
+    <p>
+      Aceste costuri le stabilește firma de foraj, nu noi. Le-am detaliat în
+      <a href="/blog/pret-foraj-put-apa/">cât costă un foraj de puț pentru apă</a>. Dacă apa nu se
+      găsește la adâncimea sau în cantitatea așteptată, banii pe foraj sunt cheltuiți, iar soluția
+      e de obicei un al doilea foraj, în alt punct. Evaluarea de {SERVICE_PRICE_LEI} lei reduce
+      acest risc înainte ca banii să fie angajați. Vezi și
+      <a href="/blog/foraj-de-proba-vs-detectie-geoelectrica/">foraj de probă sau detecție geoelectrică</a>.
+    </p>
+
+    <BlogCta />
+  </article>
+</BaseLayout>
+
+<style>
+  .price-summary {
+    margin-bottom: 1rem;
+  }
+
+  .price-card {
+    max-width: 36rem;
+  }
+
+  .price-card ul {
+    margin: 0.5rem 0 0.75rem;
+    padding-left: 1.2rem;
+  }
+
+  .price-amount {
+    font-size: 1.4rem;
+    margin: 0;
+    color: var(--color-primary-dark);
+  }
+
+  .price-note {
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+</style>

@@ -30,4 +30,4 @@ Vezi și pagina despre [detecția apei subterane în județul Alba](/zone/alba/)
 
 ## Cost și programare
 
-Costul standard al unei evaluări este de 500 lei, detaliat pe pagina de [Termeni și condiții](/termeni-si-conditii/).
+Evaluarea costă 500 lei, preț fix, și include două scanări pe teren și raportul, de regulă în aceeași zi ([vezi ce include prețul](/pret/)).
