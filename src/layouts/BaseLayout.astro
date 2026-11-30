@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppFloating from '../components/WhatsAppFloating.astro';
 import MobileCtaBar from '../components/MobileCtaBar.astro';
+import CookieBanner from '../components/CookieBanner.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { SITE_URL, SITE_NAME, GA_MEASUREMENT_ID } from '../config';
 import '../styles/global.css';
@@ -59,15 +60,27 @@ const ogImageURL = new URL(image ?? '/og-image.png', SITE_URL).toString();
 
     {import.meta.env.PROD && GA_MEASUREMENT_ID && (
       <>
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
         <script define:vars={{ GA_MEASUREMENT_ID }}>
+          // Consent Mode v2: implicit refuzat; Analytics pune cookie-uri doar după „Accept”.
           window.dataLayer = window.dataLayer || [];
-          function gtag() {
-            dataLayer.push(arguments);
-          }
-          gtag('js', new Date());
-          gtag('config', GA_MEASUREMENT_ID);
+          window.gtag = function gtag() {
+            window.dataLayer.push(arguments);
+          };
+          let stored = null;
+          try {
+            stored = localStorage.getItem('cookie_consent');
+          } catch (e) {}
+          window.gtag('consent', 'default', {
+            analytics_storage: stored === 'granted' ? 'granted' : 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+          });
+          window.gtag('set', 'ads_data_redaction', true);
+          window.gtag('js', new Date());
+          window.gtag('config', GA_MEASUREMENT_ID);
         </script>
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
         <script>
           document.addEventListener('click', (event) => {
             const target = event.target instanceof Element
@@ -94,5 +107,6 @@ const ogImageURL = new URL(image ?? '/og-image.png', SITE_URL).toString();
     <Footer />
     <WhatsAppFloating />
     <MobileCtaBar />
+    <CookieBanner />
   </body>
 </html>

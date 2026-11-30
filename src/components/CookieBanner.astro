@@ -1,0 +1,112 @@
+---
+// Bară de consimțământ pentru cookie-urile Google Analytics (Consent Mode v2).
+// Alegerea se păstrează în localStorage („cookie_consent” = granted | denied).
+// Orice element cu [data-cookie-settings] redeschide bara.
+---
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="cookie-banner-title" hidden>
+  <p id="cookie-banner-title" class="cookie-banner-text">
+    Folosim cookie-uri Google Analytics doar ca să vedem câți vizitatori avem și ce pagini citesc.
+    Nu le folosim pentru reclame. <a href="/politica-de-confidentialitate/#cookie-uri">Detalii</a>
+  </p>
+  <div class="cookie-banner-actions">
+    <button type="button" class="btn btn-outline cookie-btn" data-consent="denied">Refuz</button>
+    <button type="button" class="btn btn-outline cookie-btn" data-consent="granted">Accept</button>
+  </div>
+</div>
+
+<script>
+  const banner = document.getElementById('cookie-banner');
+
+  function readChoice(): string | null {
+    try {
+      return localStorage.getItem('cookie_consent');
+    } catch {
+      return null;
+    }
+  }
+
+  function deleteAnalyticsCookies() {
+    const host = window.location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').forEach((c) => {
+      const name = c.split('=')[0].trim();
+      if (!name.startsWith('_ga')) return;
+      for (const domain of ['', `; domain=${host}`, `; domain=.${host}`]) {
+        document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${domain}`;
+      }
+    });
+  }
+
+  function saveChoice(choice: string) {
+    try {
+      localStorage.setItem('cookie_consent', choice);
+    } catch {}
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', { analytics_storage: choice });
+    }
+    if (choice === 'denied') deleteAnalyticsCookies();
+    if (banner) banner.hidden = true;
+  }
+
+  if (banner) {
+    if (!readChoice()) banner.hidden = false;
+    banner.querySelectorAll<HTMLButtonElement>('[data-consent]').forEach((btn) => {
+      btn.addEventListener('click', () => saveChoice(btn.dataset.consent || 'denied'));
+    });
+    document.querySelectorAll('[data-cookie-settings]').forEach((el) => {
+      el.addEventListener('click', (event) => {
+        event.preventDefault();
+        banner.hidden = false;
+        banner.querySelector<HTMLButtonElement>('[data-consent="granted"]')?.focus();
+      });
+    });
+  }
+</script>
+
+<style>
+  .cookie-banner {
+    position: fixed;
+    left: 0.75rem;
+    right: 0.75rem;
+    /* deasupra barei „Sună acum / WhatsApp” de pe mobil */
+    bottom: 4.3rem;
+    z-index: 60;
+    display: grid;
+    gap: 0.75rem;
+    padding: 1rem 1.1rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  }
+
+  .cookie-banner[hidden] {
+    display: none;
+  }
+
+  .cookie-banner-text {
+    margin: 0;
+    font-size: 0.92rem;
+  }
+
+  .cookie-banner-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+  }
+
+  .cookie-btn {
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  @media (min-width: 1180px) {
+    .cookie-banner {
+      left: 1.25rem;
+      right: auto;
+      bottom: 1.25rem;
+      max-width: 30rem;
+    }
+  }
+</style>
