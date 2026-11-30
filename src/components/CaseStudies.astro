@@ -55,10 +55,15 @@ const sizes = await Promise.all(cases.map((c) => publicImageSize(c.photo)));
         </article>
       ))}
     </div>
+    <p class="case-more"><a href="/lucrari/">Vezi fotografii din toate lucrările noastre</a></p>
   </section>
 )}
 
 <style>
+  .case-more {
+    margin-top: 1rem;
+  }
+
   .case-list {
     display: grid;
     gap: 1.5rem;

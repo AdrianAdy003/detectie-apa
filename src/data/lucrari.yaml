@@ -1,0 +1,41 @@
+# Galerie cu fotografii REALE din lucrări. Cele mai noi sus.
+# Nu adăuga poze de stoc, poze generate sau rezultate neconfirmate.
+# Câmpuri: photo (din public/), photoAlt, locality, county, type (tipul lucrării),
+# description (scurt, ce se vede/ce s-a făcut), result (opțional, doar rezultat confirmat al forajului),
+# caseStudy (opțional, true dacă lucrarea apare și în „Rezultate din teren”).
+
+- photo: "/lucrari/cuzdrioara-cluj-harta-rezistivitate.webp"
+  photoAlt: "Aparat de măsură ținut în mână, cu secțiunea de rezistivitate până la 100 m adâncime, pe un teren lângă o casă în construcție la Cuzdrioara, județul Cluj"
+  locality: "Cuzdrioara"
+  county: "județul Cluj"
+  type: "Detecție geoelectrică pentru casă nouă"
+  description: "Teren lângă o casă în construcție. Pe aparat se vede secțiunea de rezistivitate până la 100 m adâncime, cu zonele albastre de rezistivitate scăzută."
+
+- photo: "/lucrari/lungesti-cluj-teren-panta.webp"
+  photoAlt: "Linie de electrozi pe un teren în pantă, pietros, și aparatul cu secțiunile de rezistivitate măsurate, la Lungești, județul Cluj"
+  locality: "Lungești"
+  county: "județul Cluj"
+  type: "Detecție geoelectrică pe teren în pantă"
+  description: "Teren în pantă, cu sol pietros. Linia de electrozi urcă panta, iar aparatul afișează secțiunile de rezistivitate măsurate."
+
+- photo: "/lucrari/salistea-veche-cluj-masuratoare.webp"
+  photoAlt: "Linie de electrozi într-o grădină cu pomi și aparatul cu secțiunea de rezistivitate pe ecran, la Săliștea Veche, județul Cluj"
+  locality: "Săliștea Veche"
+  county: "județul Cluj"
+  type: "Detecție geoelectrică în gospodărie"
+  description: "Măsurătoare într-o grădină cu pomi. Secțiunea de rezistivitate apare pe aparat direct în teren, imediat după scanare."
+
+- photo: "/lucrari/ploscos-cluj-electrozi-teren.webp"
+  photoAlt: "Electrozi înfipți în linie pe un teren cu iarbă, legați prin cablu de aparatul de măsură, la Ploscoș, județul Cluj"
+  locality: "Ploscoș"
+  county: "județul Cluj"
+  type: "Detecție geoelectrică"
+  description: "Linia de electrozi întinsă pe teren, legată la aparatul de măsură, în timpul uneia dintre scanări."
+
+- photo: "/lucrari/clopotiva-harta-rezistivitate.webp"
+  photoAlt: "Harta de rezistivitate electrică pe ecranul aparatului, în timpul măsurătorii din teren de la Clopotiva"
+  locality: "Clopotiva"
+  county: "județul Hunedoara"
+  type: "Detecție geoelectrică urmată de foraj"
+  description: "Harta de rezistivitate afișată pe aparat, direct în teren. Zonele albastre au rezistivitate scăzută, asociată de regulă cu apa."
+  result: "Foraj la 42 m în punctul recomandat, debit 3.600 litri/oră."
