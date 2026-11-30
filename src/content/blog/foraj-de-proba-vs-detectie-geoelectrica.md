@@ -51,6 +51,9 @@ fântâni vecine funcționale, la adâncimi similare), riscul unui foraj direct 
 pentru unii proprietari. Chiar și atunci, o evaluare rămâne utilă pentru a confirma adâncimea
 estimată.
 
+Dacă nu ești sigur că ai nevoie de vreuna dintre ele, vezi
+[când merită și când nu merită o detecție înainte de foraj](/blog/merita-detectie-inainte-de-foraj/).
+
 ## Concluzie
 
 Cele două metode nu se exclud — evaluarea geoelectrică este, în esență, un pas care reduce

@@ -37,7 +37,7 @@ dacă apa se găsește mai aproape de suprafață.
 
 Ca reper orientativ, un foraj de aproximativ 20 de metri, cu materiale, manoperă, transport și
 denisipare incluse, se situează undeva între 3.500 și 5.500 lei, în funcție de diametru și de
-zonă. Prețul crește, de regulă, nu doar liniar cu adâncimea, ci și din cauza utilajelor și
+zonă (pentru județul Cluj, vezi [cât costă un foraj de apă în Cluj, pe zone](/blog/cat-costa-foraj-apa-cluj/)). Prețul crește, de regulă, nu doar liniar cu adâncimea, ci și din cauza utilajelor și
 timpului suplimentar necesar la adâncimi mari — un foraj de 40-50 de metri poate avea un cost pe
 metru mai ridicat decât unul de 20 de metri.
 
