@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { WHATSAPP_URL } from '../../config';
+import { WHATSAPP_URL, OPENING_HOURS_DISPLAY, PHONE_DISPLAY } from '../../config';
 
 const title = 'Mulțumim';
 const description = 'Am primit cererea ta. Te contactăm în cel mai scurt timp.';
@@ -10,8 +10,13 @@ const description = 'Am primit cererea ta. Te contactăm în cel mai scurt timp.
   <section class="page-header container">
     <h1>Mulțumim!</h1>
     <p>
-      Am primit datele tale și te contactăm în cel mai scurt timp. Dacă vrei un răspuns mai
-      rapid, ne poți scrie direct pe WhatsApp.
+      Am primit cererea ta. Te sunăm în aceeași zi, în programul {OPENING_HOURS_DISPLAY}; dacă ai
+      trimis-o duminica, te sunăm luni. Ține telefonul aproape: apelul vine de la {PHONE_DISPLAY}.
+    </p>
+    <p>
+      Până atunci, poți vedea <a href="/pret/">ce include prețul</a> sau
+      <a href="/exemplu-raport-detectie-apa.pdf" target="_blank" rel="noopener noreferrer">un exemplu de raport</a>.
+      Dacă vrei un răspuns mai rapid, scrie-ne direct pe WhatsApp.
     </p>
     <div class="hero-actions">
       <a class="btn btn-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">

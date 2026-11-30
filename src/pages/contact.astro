@@ -61,7 +61,7 @@ const jsonLd = [
 
   <section class="container">
     <h2>Sau lasă-ne datele tale</h2>
-    <p>Completezi în 30 de secunde, te sunăm noi înapoi în aceeași zi.</p>
+    <p>Doar 3 câmpuri, completezi în 30 de secunde. Te sunăm noi înapoi în aceeași zi.</p>
 
     <form class="contact-form card" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
@@ -81,48 +81,57 @@ const jsonLd = [
       </div>
 
       <div class="form-field">
-        <label for="county">Județ</label>
-        <select id="county" name="county" required>
-          <option value="">Alege județul</option>
-          {SERVICE_AREAS.map((area) => <option value={area}>{area}</option>)}
-          <option value="Alt județ">Alt județ</option>
-        </select>
-      </div>
-
-      <div class="form-field">
-        <label for="locality">Localitate</label>
+        <label for="locality">Localitatea terenului</label>
         <input type="text" id="locality" name="locality" autocomplete="address-level2" required />
       </div>
 
-      <div class="form-field">
-        <label for="purpose">Pentru ce ai nevoie de apă? (opțional)</label>
-        <select id="purpose" name="purpose">
-          <option value="">Alege o variantă</option>
-          <option value="Casă / gospodărie">Casă / gospodărie</option>
-          <option value="Construcție nouă">Construcție nouă</option>
-          <option value="Irigații / agricol">Irigații / agricol</option>
-          <option value="Foraj anterior fără apă (a doua opinie)">Foraj anterior fără apă (a doua opinie)</option>
-          <option value="Altul">Altul</option>
-        </select>
-      </div>
+      <details class="form-details">
+        <summary>Adaugă detalii (opțional)</summary>
+        <div class="form-details-fields">
+          <div class="form-field">
+            <label for="county">Județ</label>
+            <select id="county" name="county">
+              <option value="">Alege județul</option>
+              {SERVICE_AREAS.map((area) => <option value={area}>{area}</option>)}
+              <option value="Alt județ">Alt județ</option>
+            </select>
+          </div>
 
-      <div class="form-field">
-        <label for="source">Cum ai aflat de noi? (opțional)</label>
-        <select id="source" name="source">
-          <option value="">Alege o variantă</option>
-          <option value="Google">Google</option>
-          <option value="Recomandare">Recomandare</option>
-          <option value="Facebook/Instagram">Facebook / Instagram</option>
-          <option value="Altul">Altul</option>
-        </select>
-      </div>
+          <div class="form-field">
+            <label for="purpose">Pentru ce ai nevoie de apă?</label>
+            <select id="purpose" name="purpose">
+              <option value="">Alege o variantă</option>
+              <option value="Casă / gospodărie">Casă / gospodărie</option>
+              <option value="Construcție nouă">Construcție nouă</option>
+              <option value="Irigații / agricol">Irigații / agricol</option>
+              <option value="Foraj anterior fără apă (a doua opinie)">Foraj anterior fără apă (a doua opinie)</option>
+              <option value="Altul">Altul</option>
+            </select>
+          </div>
 
-      <div class="form-field form-field-full">
-        <label for="message">Mesaj (opțional)</label>
-        <textarea id="message" name="message" rows="3"></textarea>
-      </div>
+          <div class="form-field">
+            <label for="source">Cum ai aflat de noi?</label>
+            <select id="source" name="source">
+              <option value="">Alege o variantă</option>
+              <option value="Google">Google</option>
+              <option value="Recomandare">Recomandare</option>
+              <option value="Facebook/Instagram">Facebook / Instagram</option>
+              <option value="Altul">Altul</option>
+            </select>
+          </div>
 
-      <button type="submit" class="btn btn-primary">Trimite cererea</button>
+          <div class="form-field form-field-full">
+            <label for="message">Mesaj</label>
+            <textarea id="message" name="message" rows="3"></textarea>
+          </div>
+        </div>
+      </details>
+
+      <button type="submit" class="btn btn-primary">Trimite cererea, te sunăm noi</button>
+      <p class="form-next">
+        Te sunăm în aceeași zi, în programul {OPENING_HOURS_DISPLAY}. Dacă trimiți duminica, te
+        sunăm luni.
+      </p>
 
       <p class="form-consent">
         Prin trimiterea formularului ești de acord cu <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a>.
