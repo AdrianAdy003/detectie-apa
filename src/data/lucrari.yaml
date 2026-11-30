@@ -4,6 +4,20 @@
 # description (scurt, ce se vede/ce s-a făcut), result (opțional, doar rezultat confirmat al forajului),
 # caseStudy (opțional, true dacă lucrarea apare și în „Rezultate din teren”).
 
+- photo: "/lucrari/dealu-negru-cluj-gospodarie.webp"
+  photoAlt: "Linie de electrozi întinsă pe gazonul unei gospodării, în fața unei case de lemn, și aparatul de măsură în timpul scanării, la Dealu Negru, județul Cluj"
+  locality: "Dealu Negru"
+  county: "județul Cluj"
+  type: "Detecție geoelectrică în gospodărie"
+  description: "Curtea unei case, pe gazon. Linia de electrozi se întinde de-a lungul terenului, iar aparatul rulează scanarea."
+
+- photo: "/lucrari/albac-alba-teren-panta.webp"
+  photoAlt: "Linie de electrozi întinsă pe o pantă cu iarbă, la marginea pădurii, și aparatul de măsură, la Albac, județul Alba"
+  locality: "Albac"
+  county: "județul Alba"
+  type: "Detecție geoelectrică pe teren în pantă"
+  description: "Pantă cu iarbă, în zona montană a Apusenilor. Linia de electrozi urmează terenul pe toată lungimea scanării."
+
 - photo: "/lucrari/bucea-cluj-harta-rezistivitate.webp"
   photoAlt: "Aparatul de măsură cu secțiunea de rezistivitate pe ecran, pe o pajiște de deal la Bucea, județul Cluj, cu echipamentul descărcat din mașină în fundal"
   locality: "Bucea"
@@ -52,6 +66,13 @@
   county: "județul Cluj"
   type: "Detecție geoelectrică"
   description: "Linia de electrozi întinsă pe teren, legată la aparatul de măsură, în timpul uneia dintre scanări."
+
+- photo: "/lucrari/clopotiva-hunedoara-sectiune-rezistivitate.webp"
+  photoAlt: "Secțiune de rezistivitate electrică pe ecranul aparatului, cu zone albastre în partea de sus, la lucrarea de la Clopotiva, județul Hunedoara"
+  locality: "Clopotiva"
+  county: "județul Hunedoara"
+  type: "Detecție geoelectrică urmată de foraj"
+  description: "Secțiunea de rezistivitate de pe aparat, la aceeași lucrare. Zonele albastre arată rezistivitate scăzută, iar cele roșii, de la bază, rezistivitate ridicată."
 
 - photo: "/lucrari/clopotiva-harta-rezistivitate.webp"
   photoAlt: "Harta de rezistivitate electrică pe ecranul aparatului, în timpul măsurătorii din teren de la Clopotiva"
