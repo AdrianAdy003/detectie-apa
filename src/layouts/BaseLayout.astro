@@ -82,18 +82,28 @@ const ogImageURL = new URL(image ?? '/og-image.png', SITE_URL).toString();
         </script>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
         <script>
+          // Evenimente de conversie: telefon, WhatsApp, „Solicită o ofertă” (orice link spre /contact/).
           document.addEventListener('click', (event) => {
             const target = event.target instanceof Element
-              ? event.target.closest('a[href^="tel:"], a[href*="wa.me"]')
+              ? event.target.closest('a[href^="tel:"], a[href*="wa.me"], a[href="/contact/"]')
               : null;
-            if (!target) return;
+            if (!target || typeof window.gtag !== 'function') return;
             const href = target.getAttribute('href') || '';
-            const eventName = href.startsWith('tel:') ? 'click_telefon' : 'click_whatsapp';
-            if (typeof window.gtag === 'function') {
-              const ctaLocation = target.closest('[data-cta]')?.getAttribute('data-cta') || 'altul';
-              window.gtag('event', eventName, { page_path: window.location.pathname, cta_location: ctaLocation });
-            }
+            const eventName = href.startsWith('tel:')
+              ? 'click_telefon'
+              : href === '/contact/'
+                ? 'click_solicita_oferta'
+                : 'click_whatsapp';
+            const ctaLocation =
+              target.closest('[data-cta]')?.getAttribute('data-cta') ||
+              (target.closest('header') ? 'meniu' : target.closest('footer') ? 'subsol' : 'altul');
+            window.gtag('event', eventName, { page_path: window.location.pathname, cta_location: ctaLocation });
           });
+
+          // Vizualizarea paginii de preț, ca eveniment separat (se poate marca drept eveniment cheie).
+          if (window.location.pathname === '/pret/' && typeof window.gtag === 'function') {
+            window.gtag('event', 'vizualizare_pret', { page_path: '/pret/' });
+          }
         </script>
       </>
     )}

@@ -30,7 +30,7 @@ const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
           <li>Raport cu punctul recomandat și adâncimea estimată</li>
           <li>Recomandare bazată pe măsurători, nu pe presupuneri</li>
         </ul>
-        <div class="hero-actions">
+        <div class="hero-actions" data-cta="hero">
           <a class="btn btn-primary" href="/contact/">Solicită o ofertă</a>
           <a class="btn btn-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
             Scrie-ne pe WhatsApp
