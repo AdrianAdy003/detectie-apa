@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { localBusinessJsonLd } from '../lib/jsonld';
-import { WHATSAPP_URL, SERVICE_AREAS, MAX_DEPTH_METERS, SERVICE_PRICE_LEI, GOOGLE_BUSINESS_PROFILE_URL, RESPONSE_TIME_TEXT, GOOGLE_RATING } from '../config';
+import { WHATSAPP_URL, SERVICE_AREAS, MAX_DEPTH_METERS, SERVICE_PRICE_LEI, GOOGLE_BUSINESS_PROFILE_URL, RESPONSE_TIME_TEXT, GOOGLE_RATING, REPORT_DELIVERY_TEXT } from '../config';
 import Testimonials from '../components/Testimonials.astro';
 import CaseStudies from '../components/CaseStudies.astro';
 import { getCollection } from 'astro:content';
@@ -25,6 +25,11 @@ const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
           forezi — investigație pe teren, măsurători geoelectrice și un raport cu zona recomandată
           și adâncimea estimată, fără foraj de probă și fără să afectăm terenul.
         </p>
+        <ul class="hero-benefits">
+          <li>Măsurători efectuate direct pe teren</li>
+          <li>Raport cu punctul recomandat și adâncimea estimată</li>
+          <li>Recomandare bazată pe măsurători, nu pe presupuneri</li>
+        </ul>
         <div class="hero-actions">
           <a class="btn btn-primary" href="/contact/">Solicită o ofertă</a>
           <a class="btn btn-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
@@ -81,6 +86,32 @@ const recentPosts = (await getCollection('blog', ({ data }) => !data.draft))
         </p>
       </div>
     </div>
+  </section>
+
+  <section class="container">
+    <h2>Cum funcționează</h2>
+    <ol class="steps">
+      <li class="card">
+        <h3>Ne contactezi</h3>
+        <p>Ne trimiți localitatea terenului și scopul puțului sau al forajului.</p>
+      </li>
+      <li class="card">
+        <h3>Programăm vizita</h3>
+        <p>Stabilim împreună data, accesul pe teren și ce trebuie pregătit.</p>
+      </li>
+      <li class="card">
+        <h3>Măsurăm terenul</h3>
+        <p>Facem două scanări geoelectrice pe teren, în aproximativ o oră și jumătate.</p>
+      </li>
+      <li class="card">
+        <h3>Primești raportul</h3>
+        <p>Raportul cu punctul recomandat și adâncimea estimată îl primești {REPORT_DELIVERY_TEXT}.</p>
+      </li>
+    </ol>
+    <p class="steps-more">
+      <a href="/cum-functioneaza/">Cum funcționează metoda geoelectrică</a> ·
+      <a href="/pret/">Ce include prețul de {SERVICE_PRICE_LEI} lei</a>
+    </p>
   </section>
 
   <section class="container">
