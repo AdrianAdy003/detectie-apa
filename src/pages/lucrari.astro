@@ -11,8 +11,7 @@ interface Lucrare {
   photoAlt: string;
   locality: string;
   county: string;
-  type: string;
-  description: string;
+  description?: string;
   result?: string;
 }
 
@@ -52,8 +51,7 @@ const jsonLd = breadcrumbListJsonLd([
           />
           <figcaption>
             <p class="gallery-place">{l.locality}, {l.county}</p>
-            <p class="gallery-type">{l.type}</p>
-            <p>{l.description}</p>
+            {l.description && <p>{l.description}</p>}
             {l.result && <p class="gallery-result"><strong>Rezultat:</strong> {l.result}</p>}
           </figcaption>
         </figure>
@@ -102,11 +100,6 @@ const jsonLd = breadcrumbListJsonLd([
   .gallery-place {
     font-weight: 700;
     color: var(--color-primary-dark);
-  }
-
-  .gallery-type {
-    color: var(--color-text-muted);
-    font-size: 0.85rem !important;
   }
 
   .gallery-result {
