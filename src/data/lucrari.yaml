@@ -4,6 +4,27 @@
 # description (scurt, ce se vede/ce s-a făcut), result (opțional, doar rezultat confirmat al forajului),
 # caseStudy (opțional, true dacă lucrarea apare și în „Rezultate din teren”).
 
+- photo: "/lucrari/bucea-cluj-harta-rezistivitate.webp"
+  photoAlt: "Aparatul de măsură cu secțiunea de rezistivitate pe ecran, pe o pajiște de deal la Bucea, județul Cluj, cu echipamentul descărcat din mașină în fundal"
+  locality: "Bucea"
+  county: "județul Cluj"
+  type: "Detecție geoelectrică în zonă de deal"
+  description: "Pajiște de deal, în zonă montană. Pe aparat se vede secțiunea de rezistivitate, cu zonele albastre de rezistivitate scăzută la mai multe adâncimi."
+
+- photo: "/lucrari/negreni-cluj-teren-impadurit.webp"
+  photoAlt: "Electrod înfipt prin stratul de frunze pe un teren împădurit în pantă, legat prin cablu de aparatul de măsură, la Negreni, județul Cluj"
+  locality: "Negreni"
+  county: "județul Cluj"
+  type: "Detecție geoelectrică pe teren împădurit"
+  description: "Teren în pantă, la marginea pădurii. Electrozii se înfig direct prin stratul de frunze, fără să curățăm sau să săpăm terenul."
+
+- photo: "/lucrari/bichigiu-bistrita-nasaud-gradina.webp"
+  photoAlt: "Linie de electrozi într-o grădină de lângă un pârâu și aparatul de măsură în timpul scanării, la Bichigiu, județul Bistrița-Năsăud"
+  locality: "Bichigiu"
+  county: "județul Bistrița-Năsăud"
+  type: "Detecție geoelectrică în gospodărie"
+  description: "Grădină aflată lângă un pârâu. Linia de electrozi e întinsă printre pomi, iar aparatul rulează scanarea."
+
 - photo: "/lucrari/cuzdrioara-cluj-harta-rezistivitate.webp"
   photoAlt: "Aparat de măsură ținut în mână, cu secțiunea de rezistivitate până la 100 m adâncime, pe un teren lângă o casă în construcție la Cuzdrioara, județul Cluj"
   locality: "Cuzdrioara"
